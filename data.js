@@ -1634,3 +1634,481 @@ gcseData.geography.boards.edexcel = {
     }
   ]
 };
+
+gcseData.history = {
+  name: "History",
+  boards: {}
+};
+
+gcseData.history.boards.aqa = {
+  boardName: "AQA (8145)",
+  pastPapersUrl: "https://aqa.org.uk",
+  specUrl: "https://aqa.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1: Understanding the Modern World",
+      details: "2 hrs • 84 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "Section A: Period Studies (e.g. Germany 1890–1945 / USA 1920–1973)",
+          notes: [
+            "Interpretation Comparison (4 + 4 + 8 marks): Focus on 'What' the interpretations say (content) AND 'Why' the authors have different views (provenance: time, purpose, audience).",
+            "12-mark 'Which was the more important reason' essay: Write two developed PEEL paragraphs (one for each bullet point) plus a clear judgement conclusion comparing their impact."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA History Paper 1 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "Section B: Wider World Depth (e.g. Conflict & Tension / Cold War)",
+          notes: [
+            "Source Utility (12 marks): Evaluate BOTH sources using COP (Content + Own Knowledge + Provenance). Never dismiss a source just because it is biased—explain what it reveals despite its bias.",
+            "'Write an account' (8 marks): Write a chronological cause-and-consequence narrative showing how one event led to an international crisis.",
+            "16-mark + 4 SPaG essay: Evaluate the named factor against two other factors and reach a sustained conclusion."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA History Conflict & Tension",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2: Shaping the Nation",
+      details: "2 hrs • 84 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "Section A: Thematic Study (e.g. Health & the People / Power & the People)",
+          notes: [
+            "Significance (8 marks): Explain significance at the time AND long-term impact later in history.",
+            "Comparison (8 marks): Identify two clear points of similarity or difference across two different historical periods.",
+            "16-mark + 4 SPaG Factor Essay: Compare the named factor (e.g. Science, War, Government, Religion, Individuals) across Medieval, Renaissance, 19th-Century, and Modern eras."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA History Thematic Study",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "Section B: British Depth & Historic Environment (e.g. Elizabethan England)",
+          notes: [
+            "Historic Environment (16 marks): Always link your specific knowledge of the named site (e.g. Hardwick Hall / Globe Theatre / Spanish Armada) directly to the main theme in the question.",
+            "Convincing Interpretation (8 marks): Test the interpretation against your own contextual knowledge—explain what is accurate and what it exaggerates or omits."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA History Elizabethan England",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.history.boards.edexcel = {
+  boardName: "Edexcel (1HI0)",
+  pastPapersUrl: "https://pearson.com",
+  specUrl: "https://pearson.com",
+  papers: [
+    {
+      paperName: "Paper 1: Thematic Study & Historic Environment",
+      details: "1 hr 15 mins • 52 marks • 30% of GCSE",
+      subtopics: [
+        {
+          title: "1. Thematic Study (e.g. Medicine in Britain / Crime & Punishment)",
+          notes: [
+            "Historic Environment (4 + 8 + 4 marks): Know specific details of your site (e.g. Western Front / Whitechapel) and how to frame a follow-up enquiry question using specific primary sources.",
+            "12-mark 'Explain why': Write 3 analytical PEEL paragraphs focused on causation/change—never just tell a story.",
+            "16-mark + 4 SPaG 'How far do you agree': Cover the two given bullet points plus a third factor of your own, weighing turning points across time periods."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel History Paper 1 Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2: Period Study & British Depth Study",
+      details: "1 hr 45 mins • 64 marks • 40% of GCSE",
+      subtopics: [
+        {
+          title: "2. Period Study & British Depth (e.g. Cold War & Elizabeth I)",
+          notes: [
+            "Narrative Account (8 marks): Link events together with clear cause-and-effect connectives ('This led to...', 'As a consequence...') to show how a crisis developed.",
+            "Importance (8 marks): Explain why an event mattered for international relations (e.g. Cuban Missile Crisis, Berlin Wall, Fall of the USSR).",
+            "British Depth 16-mark essay: Structure with clear thematic criteria (religious, political, economic, foreign threat) and reach a decisive overall judgement."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel History Paper 2 Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 3: Modern Depth Study",
+      details: "1 hr 20 mins • 52 marks • 30% of GCSE",
+      subtopics: [
+        {
+          title: "3. Modern Depth (e.g. Weimar & Nazi Germany / USA 1954–75)",
+          notes: [
+            "Source Utility (8 marks): Analyse BOTH sources using Content, Own Knowledge, and NOP (Nature, Origin, Purpose) to judge usefulness for the specific enquiry.",
+            "Interpretations (4 + 4 + 16 marks + 4 SPaG): Identify the main difference between Interpretation 1 and 2, explain why they differ (authors' focus/sources used), then evaluate how far you agree with Interpretation 2 using both interpretations and your own knowledge."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel History Paper 3 Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.spanish = {
+  name: "Spanish",
+  boards: {}
+};
+
+gcseData.spanish.boards.aqa = {
+  boardName: "AQA (8692)",
+  pastPapersUrl: "https://aqa.org.uk",
+  specUrl: "https://aqa.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1 & Paper 3: Listening & Reading",
+      details: "25% each • Includes Dictation & Translation into English",
+      subtopics: [
+        {
+          title: "Themes 1–3: Vocabulary, Distractors & Dictation",
+          notes: [
+            "Watch out for negative traps and time-frame shifts (e.g. 'antes solía...' vs 'ahora...' vs 'en el futuro...')—examiners test whether you spot when an opinion changes.",
+            "Synonyms & paraphrasing: The audio/text rarely uses the exact words in the question (e.g. 'barato' in text = 'no cuesta mucho' in question).",
+            "Dictation (Listening): Listen for silent 'h', accents on past/future endings (habló vs hablo), and gender/plural agreements (-o/-a, -os/-as).",
+            "Translation into English (Reading): Translate every single word accurately, paying close attention to verb tenses and negatives (nunca, tampoco, nadie)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA GCSE Spanish Listening & Reading Tips",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2: Speaking",
+      details: "25% of GCSE • Role-play, Read Aloud, Photo Card & General Conversation",
+      subtopics: [
+        {
+          title: "Role-Play, Photo Card & General Conversation",
+          notes: [
+            "Role-Play: Keep answers short, accurate, and directly tied to each bullet point. Always prepare a clear question for the '?' prompt (e.g. '¿A qué hora empieza?' / '¿Cuánto cuesta?').",
+            "Read Aloud & Follow-up: Practise Spanish phonics (ll, ñ, j, z/ce/ci, silent h) and answer the follow-up questions with developed opinions.",
+            "Photo Card & Conversation: Use PALM (People, Action, Location, Mood) to describe the photo, then include at least 3 tenses (past, present, future) and justified opinions in the conversation."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA GCSE Spanish Speaking Grade 9 Guide",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 4: Writing",
+      details: "25% of GCSE • 90-word, 150-word (Higher) & Translation into Spanish",
+      subtopics: [
+        {
+          title: "90-Word, 150-Word Essays & Translation",
+          notes: [
+            "Cover EVERY bullet point equally—missing even one bullet point caps your communication mark.",
+            "Grade 7–9 Complex Structures checklist: Use 'lo bueno/malo es que...', 'antes solía + infinitive', 'si tuviera más tiempo + conditional', 'para + infinitive', and subjunctive triggers ('cuando sea mayor', 'es importante que sea...').",
+            "Variety of tenses: Include preterite, imperfect, present, near future (voy a + inf), simple future, and conditional across your essay.",
+            "Translation into Spanish: Double-check verb endings, adjective agreements, and irregular preterite/future stems (fui, hice, tuve, podré, tendré)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA GCSE Spanish Writing Grade 9 Phrases",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.spanish.boards.edexcel = {
+  boardName: "Edexcel (1SP1)",
+  pastPapersUrl: "https://pearson.com",
+  specUrl: "https://pearson.com",
+  papers: [
+    {
+      paperName: "Paper 1: Speaking",
+      details: "25% of GCSE • Read Aloud, Role-Play & Picture Task with Conversation",
+      subtopics: [
+        {
+          title: "Read Aloud, Role-Play & Picture Discussion",
+          notes: [
+            "Read Aloud: Focus on stress rules (words ending in vowels, 'n', or 's' stress the second-to-last syllable unless there is a written accent) and smooth pacing.",
+            "Role-Play: Deliver clear, concise responses to each prompt without over-complicating—save your complex grammar for the Picture Task and Conversation.",
+            "Conversation: Develop every answer with reasons ('ya que', 'dado que'), contrasting viewpoints ('sin embargo', 'por otro lado'), and 3+ time frames."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel GCSE Spanish Speaking Tips",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2 & Paper 3: Listening & Reading",
+      details: "25% each • Includes Dictation & Translation into English",
+      subtopics: [
+        {
+          title: "Thematic Contexts, Dictation & Translation",
+          notes: [
+            "Edexcel tests vocabulary strictly from the defined specification word list—learn high-frequency verbs, connectives, and time phrases inside out.",
+            "Dictation (Listening): Use grammar clues even if a silent letter or soft ending is hard to hear (e.g. plural nouns need plural adjectives and verbs).",
+            "Reading Comprehension: Read the questions first, underline tense markers in the text, and never leave multiple-choice or gap-fill boxes blank."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel GCSE Spanish Listening & Reading",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 4: Writing",
+      details: "25% of GCSE • 80–90 words, 130–150 words (Higher) & Translation",
+      subtopics: [
+        {
+          title: "Extended Writing & Translation into Spanish",
+          notes: [
+            "Plan 3 minutes before writing: Map out which tense and complex structure you will use for each of the 4 bullet points.",
+            "Include idiomatic expressions ('vale la pena', 'me di cuenta de que', 'a pesar de que') alongside preterite, imperfect, future, and conditional verbs.",
+            "Leave 5 minutes at the end solely to proofread verb endings, gender/number agreement, and accents."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel GCSE Spanish Writing Grade 9",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.business = {
+  name: "Business",
+  boards: {}
+};
+
+gcseData.business.boards.edexcel = {
+  boardName: "Edexcel (1BS0)",
+  pastPapersUrl: "https://pearson.com",
+  specUrl: "https://pearson.com",
+  papers: [
+    {
+      paperName: "Paper 1: Investigating Small Business (Theme 1)",
+      details: "1 hr 45 mins • 90 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "1.1–1.3 Enterprise, Spotting Opportunities & Putting Ideas into Practice",
+          notes: [
+            "Use 'BLT' (Because, Leads to, Therefore) to build 3-step chains of reasoning in every 3-mark and 6-mark 'Analyse' question.",
+            "Key formulas: Revenue = Price × Quantity; Total Costs = Fixed Costs + Variable Costs; Profit = Total Revenue − Total Costs; Break-Even = Fixed Costs ÷ (Price − Variable Cost per unit).",
+            "Cash flow vs Profit: A profitable business can still fail if it runs out of cash to pay short-term suppliers/wages (negative net cash flow)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch BizConSesh: Edexcel Theme 1",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "1.4–1.5 Making the Business Effective & External Influences",
+          notes: [
+            "Liability: Sole traders & partnerships have unlimited liability (personal assets at risk); Private Limited Companies (Ltd) have limited liability.",
+            "Marketing Mix (4Ps): Product, Price, Place, Promotion must stay consistent with the target market and brand image.",
+            "External influences: Interest rates (higher rates increase loan repayments and reduce consumer spending), exchange rates (SPICED: Strong Pound Imports Cheap, Exports Dear), and legislation."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Tutor2u: Edexcel Theme 1 Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2: Building a Business (Theme 2)",
+      details: "1 hr 45 mins • 90 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "2.1–2.2 Growing the Business & Marketing Decisions",
+          notes: [
+            "Organic (internal) growth vs Inorganic (mergers/takeovers): Inorganic growth is rapid but risks culture clashes and diseconomies of scale.",
+            "Sources of finance for PLCs: Share capital (no interest, but dilutes ownership/control) vs Retained profit vs Loan capital.",
+            "Product Life Cycle: Introduction, Growth, Maturity, Decline—use extension strategies (rebranding, new flavours, new markets) during maturity."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch BizConSesh: Edexcel Theme 2 Growth & Marketing",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "2.3–2.5 Operational, Financial & HR Decisions",
+          notes: [
+            "Production methods: Job (bespoke, high unit cost), Batch (flexible, some downtime), Flow (mass production, economies of scale, high setup cost); JIT vs JIC stock control.",
+            "Financial ratios: Gross Profit Margin = (Gross Profit ÷ Revenue) × 100; Net Profit Margin = (Net Profit ÷ Revenue) × 100; ARR = (Average Annual Profit ÷ Cost of Investment) × 100.",
+            "9-mark 'Justify' & 12-mark 'Evaluate' structure: Always apply to the specific business in the case study and conclude with 'It depends on...' (e.g. budget, competition, short-term vs long-term)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Tutor2u: Edexcel Theme 2 Finance & HR",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.business.boards.aqa = {
+  boardName: "AQA (8132)",
+  pastPapersUrl: "https://aqa.org.uk",
+  specUrl: "https://aqa.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1: Influences of Operations & HRM on Business Activity",
+      details: "1 hr 45 mins • 90 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "3.1–3.2 Business in the Real World & Influences on Business",
+          notes: [
+            "Ownership & liability: Sole traders & partnerships (unlimited liability) vs Private Limited Companies (Ltd) & Public Limited Companies (Plc) (limited liability).",
+            "Stakeholders vs Shareholders: Shareholders want dividends and share price growth; employees, customers, suppliers, and local communities often have conflicting objectives.",
+            "External influences: Ethics vs profit trade-offs, sustainability, globalisation (exchange rates & tariffs), and economic climate (interest rates & consumer income)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA Business Paper 1: Real World & Influences",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "3.3–3.4 Business Operations & Human Resources",
+          notes: [
+            "Operations: Job vs Flow production, Lean production (Just-in-Time stock control reduces storage costs but risks stockouts if suppliers delay), and Total Quality Management (TQM).",
+            "Organisational structures: Tall (narrow span of control, slow communication, clear promotion paths) vs Flat (wide span of control, faster decisions, high workload).",
+            "Motivation (financial vs non-financial): Piece rate, commission, and profit sharing vs job enrichment, training, and autonomy."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA Business: Operations & HR",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2: Influences of Marketing & Finance on Business Activity",
+      details: "1 hr 45 mins • 90 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "3.5 Marketing (Segmentation, Research & 4Ps)",
+          notes: [
+            "Primary vs Secondary market research: Primary is tailored and up-to-date but costly; secondary is cheap and quick but may be outdated or biased.",
+            "Pricing strategies: Price skimming (high initial price for innovative tech), penetration pricing (low launch price to gain market share), competitive, and cost-plus.",
+            "E-commerce & digital communication: Expands global reach and lowers fixed high-street rent costs, but increases price transparency and delivery/return costs."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA Business Paper 2: Marketing",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "3.6 Finance (Cash Flow, Ratios & Evaluation)",
+          notes: [
+            "Key formulas: Gross Profit Margin = (Gross Profit ÷ Revenue) × 100; Net Profit Margin = (Net Profit ÷ Revenue) × 100; Average Rate of Return (ARR) = (Average Annual Profit ÷ Initial Outlay) × 100.",
+            "Break-even charts: Identify fixed costs, total costs, revenue line, break-even output, and margin of safety (Actual Output − Break-Even Output).",
+            "9-mark & 12-mark 'Recommend / Evaluate' questions: Use contextualised advantages and disadvantages for both options, then finish with a clear judgement justified by the case study's size, budget, and objectives."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA Business Paper 2: Finance",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.mediafilm = {
+  name: "Media & Film Studies",
+  boards: {}
+};
+
+gcseData.mediafilm.boards.eduqasMedia = {
+  boardName: "Eduqas Media Studies",
+  pastPapersUrl: "https://eduqas.co.uk",
+  specUrl: "https://eduqas.co.uk",
+  papers: [
+    {
+      paperName: "Component 1: Exploring the Media",
+      details: "1 hr 30 mins • 80 marks • 40% of GCSE",
+      subtopics: [
+        {
+          title: "Section A & B: Media Language, Representation, Industries & Audiences",
+          notes: [
+            "Theoretical Framework: Always anchor every answer in Media Language (mise-en-scène, camerawork, editing, typography), Representation (stereotypes, countertypes, Stuart Hall), Industries (conglomerates, vertical/horizontal integration), and Audiences (Uses & Gratifications, demographics/psychographics).",
+            "Unseen Text Analysis: Identify explicit visual/technical codes first, then explain their connotations and ideological message.",
+            "Set Products (e.g. Quality Street, This Girl Can, The Guardian, The Sun, James Bond/Black Widow, Fortnite): Memorise specific institutional facts, release contexts, and target audience appeals."
+          ],
+          pmtUrl: "https://eduqas.co.uk",
+          videoLabel: "Watch Mrs Fisher: Eduqas Media Component 1",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Component 2: Understanding Media Forms & Products",
+      details: "1 hr 30 mins • 60 marks • 30% of GCSE (plus 30% NEA)",
+      subtopics: [
+        {
+          title: "Section A & B: Television (Crime/Sitcom) & Music Videos / Online Media",
+          notes: [
+            "Television Set Products (e.g. Luther / The Sweeney or Friends / Modern Family): Compare historical/social contexts (e.g. 1970s vs modern policing or representation of gender/diversity).",
+            "Music Videos & Online Media (e.g. Taylor Swift, Bruno Mars, Stormzy / Lizzo, Justin Bieber): Analyse star persona construction (Richard Dyer), intertextuality, synergy across social media, and audience interaction."
+          ],
+          pmtUrl: "https://eduqas.co.uk",
+          videoLabel: "Watch Mrs Fisher: Eduqas Media Component 2",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.mediafilm.boards.aqaMedia = {
+  boardName: "AQA Media Studies (8572)",
+  pastPapersUrl: "https://aqa.org.uk",
+  specUrl: "https://aqa.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1 & Paper 2: Media One & Media Two",
+      details: "1 hr 30 mins each • 84 marks each • 70% total (30% NEA)",
+      subtopics: [
+        {
+          title: "Close Study Products (CSPs) & Theoretical Perspectives",
+          notes: [
+            "Apply key theorists explicitly for Top Band (Level 4) marks: Roland Barthes (semiotics: denotation/connotation), Steve Neale (genre: repetition & difference), Tzvetan Todorov (narrative equilibrium), Laura Mulvey (male gaze), and Stuart Hall (representation & audience reception).",
+            "Compare unseen texts with your CSPs using precise terminology (diegetic/non-diegetic sound, low-key lighting, anchorage text, convergence, public service vs commercial broadcasting)."
+          ],
+          pmtUrl: "https://aqa.org.uk",
+          videoLabel: "Watch AQA GCSE Media Studies CSP Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.mediafilm.boards.eduqasFilm = {
+  boardName: "Eduqas Film Studies",
+  pastPapersUrl: "https://eduqas.co.uk",
+  specUrl: "https://eduqas.co.uk",
+  papers: [
+    {
+      paperName: "Component 1 & Component 2: US & Global Film",
+      details: "1 hr 30 mins each • 70 marks each • 70% total (30% NEA)",
+      subtopics: [
+        {
+          title: "Key Elements of Film Form, Context & Narrative",
+          notes: [
+            "Micro-elements of film form: Analyse cinematography (shot types, camera movement, framing), mise-en-scène (setting, props, costume, lighting), editing (continuity, montage, pace), and sound (diegetic, non-diegetic, contrapuntal) in specific key sequences.",
+            "US Film Comparison (Component 1): Compare a 1950s Hollywood film (e.g. Rebel Without a Cause) with a 1970s/80s film (e.g. Ferris Bueller's Day Off), linking stylistic choices to social/historical context and genre conventions.",
+            "Global & Contemporary UK Film (Component 2): Focus on narrative structure (non-linear, enigma codes), representation of age/culture/gender, and aesthetic style."
+          ],
+          pmtUrl: "https://eduqas.co.uk",
+          videoLabel: "Watch Eduqas GCSE Film Studies Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
