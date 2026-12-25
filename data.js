@@ -7,8 +7,8 @@ gcseData.biology = {
 
 gcseData.biology.boards.aqa = {
   boardName: "AQA (8461)",
-  pastPapersUrl: "https://aqa.org.uk",
-  specUrl: "https://aqa.org.uk",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-biology/",
+  specUrl: "https://www.aqa.org.uk/subjects/biology/gcse/biology-8461/specification/specification-at-a-glance",
   papers: [
     {
       paperName: "Paper 1 (Topics 1–4)",
@@ -22,9 +22,9 @@ gcseData.biology.boards.aqa = {
             "Required Practicals: Microscopy and Osmosis (percentage change in mass of potato cylinders).",
             "Active transport moves substances against a concentration gradient using energy from respiration."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-aqa/cell-biology/",
           videoLabel: "Watch FreeScienceLessons: Cell Biology",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://www.youtube.com/@Freesciencelessons"
         },
         {
           title: "2. Organisation",
@@ -34,9 +34,9 @@ gcseData.biology.boards.aqa = {
             "Arteries have thick muscular/elastic walls for high pressure; veins have valves to prevent backflow.",
             "Transpiration increases with higher temperature, wind speed, and light intensity, and decreases with high humidity."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-aqa/organisation/",
           videoLabel: "Watch FreeScienceLessons: Organisation",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://www.youtube.com/@Freesciencelessons"
         },
         {
           title: "3. Infection and Response",
@@ -46,9 +46,9 @@ gcseData.biology.boards.aqa = {
             "Vaccines introduce dead/inactive pathogens so memory lymphocytes rapidly produce antibodies upon re-infection.",
             "Monoclonal antibodies (Triple only) are made from hybridoma cells and bind to specific antigens."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-aqa/infection-and-response/",
           videoLabel: "Watch FreeScienceLessons: Infection & Response",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://www.youtube.com/@Freesciencelessons"
         },
         {
           title: "4. Bioenergetics",
@@ -58,9 +58,9 @@ gcseData.biology.boards.aqa = {
             "Aerobic respiration uses oxygen; anaerobic respiration in muscles produces lactic acid and creates an oxygen debt.",
             "Metabolism is the sum of all chemical reactions in a cell or the body."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-aqa/bioenergetics/",
           videoLabel: "Watch FreeScienceLessons: Bioenergetics",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://www.youtube.com/@Freesciencelessons"
         }
       ]
     },
@@ -76,9 +76,9 @@ gcseData.biology.boards.aqa = {
             "Menstrual cycle: FSH matures egg, LH triggers ovulation, Oestrogen & Progesterone maintain uterus lining.",
             "Triple only: Eye structure, brain regions, thermoregulation, kidney filtration/ADH, and plant hormones."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-aqa/homeostasis-and-response/",
           videoLabel: "Watch FreeScienceLessons: Homeostasis",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://www.youtube.com/@Freesciencelessons"
         },
         {
           title: "6. Inheritance, Variation and Evolution",
@@ -88,9 +88,9 @@ gcseData.biology.boards.aqa = {
             "Natural selection: Variation via mutation → better adapted survive and reproduce → advantageous alleles passed on.",
             "Antibiotic resistance in bacteria provides direct evidence for evolution."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-aqa/inheritance-variation-evolution/",
           videoLabel: "Watch FreeScienceLessons: Inheritance & Evolution",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://www.youtube.com/@Freesciencelessons"
         },
         {
           title: "7. Ecology",
@@ -99,9 +99,9 @@ gcseData.biology.boards.aqa = {
             "Carbon cycle: Photosynthesis removes CO₂; respiration, combustion, and decay return CO₂.",
             "Triple only: Trophic levels, pyramids of biomass (~10% transferred per level), and food security."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-aqa/ecology/",
           videoLabel: "Watch FreeScienceLessons: Ecology",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://www.youtube.com/@Freesciencelessons"
         }
       ]
     }
@@ -109,8 +109,8 @@ gcseData.biology.boards.aqa = {
 };
 gcseData.biology.boards.edexcel = {
   boardName: "Edexcel (1BI0)",
-  pastPapersUrl: "https://pearson.com",
-  specUrl: "https://pearson.com",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-biology/",
+  specUrl: "https://qualifications.pearson.com/content/dam/pdf/GCSE/Science/2016/Specification/gcse-biology-spec.pdf?googsrc=ai-uk",
   papers: [
     {
       paperName: "Paper 1 (Topics 1–5)",
@@ -123,9 +123,9 @@ gcseData.biology.boards.edexcel = {
             "Enzymes: Lock-and-key hypothesis, denaturation, and Core Practicals on pH and food tests.",
             "Transport: Diffusion, osmosis (Core Practical with potato strips), and active transport."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-edexcel/",
           videoLabel: "Watch Edexcel Topic 1 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         },
         {
           title: "2. Cells and Control",
@@ -134,9 +134,9 @@ gcseData.biology.boards.edexcel = {
             "Stem cells in animals and meristems in plants.",
             "Nervous system: Sensory, relay, and motor neurones, synapses, and reflex arcs; Triple: brain and eye."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-edexcel/",
           videoLabel: "Watch Edexcel Topic 2 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         },
         {
           title: "3. Genetics",
@@ -144,9 +144,9 @@ gcseData.biology.boards.edexcel = {
             "Meiosis, DNA structure (double helix, A-T and C-G base pairs), and protein synthesis.",
             "Monohybrid inheritance, Punnett squares, sex determination, and codominance/blood groups (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-edexcel/",
           videoLabel: "Watch Edexcel Topic 3 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         },
         {
           title: "4. Natural Selection and Genetic Modification",
@@ -154,9 +154,9 @@ gcseData.biology.boards.edexcel = {
             "Darwin and Wallace's theory of natural selection, pentadactyl limb, and Three Domains classification.",
             "Selective breeding, genetic engineering (restriction enzymes & ligase), and tissue culture."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-edexcel/",
           videoLabel: "Watch Edexcel Topic 4 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         },
         {
           title: "5. Health, Disease and Medicines",
@@ -164,9 +164,9 @@ gcseData.biology.boards.edexcel = {
             "Communicable vs non-communicable diseases, pathogens (cholera, TB, malaria, HIV), and STIs.",
             "Immune response, immunisation, antibiotics, aseptic technique (Core Practical), and monoclonal antibodies."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-edexcel/",
           videoLabel: "Watch Edexcel Topic 5 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         }
       ]
     },
@@ -180,9 +180,9 @@ gcseData.biology.boards.edexcel = {
             "Photosynthesis limiting factors, inverse square law, and Core Practical using algal balls.",
             "Root hair cells, xylem (transpiration stream), phloem (translocation), and plant hormones (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-edexcel/",
           videoLabel: "Watch Edexcel Topic 6 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         },
         {
           title: "7. Animal Coordination and Homeostasis",
@@ -190,9 +190,9 @@ gcseData.biology.boards.edexcel = {
             "Endocrine glands, adrenaline, thyroxine (negative feedback), menstrual cycle hormones, and contraception.",
             "Blood glucose regulation (Type 1 vs Type 2 diabetes), thermoregulation, and kidneys (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-edexcel/",
           videoLabel: "Watch Edexcel Topic 7 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         },
         {
           title: "8. Exchange and Transport in Animals",
@@ -200,9 +200,9 @@ gcseData.biology.boards.edexcel = {
             "Surface area to volume ratio, alveoli adaptations, blood components, blood vessels, and heart structure.",
             "Aerobic vs anaerobic respiration and Core Practical on respiration rates."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-edexcel/",
           videoLabel: "Watch Edexcel Topic 8 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://www.youtube.com/user/MrExham"
         },
         {
           title: "9. Ecosystems and Material Cycles",
@@ -210,9 +210,9 @@ gcseData.biology.boards.edexcel = {
             "Abiotic/biotic factors, quadrats & belt transects (Core Practical), parasitism, and mutualism.",
             "Carbon cycle, water cycle, nitrogen cycle, biodiversity, and food security."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.physicsandmathstutor.com/biology-revision/gcse-edexcel/",
           videoLabel: "Watch Edexcel Topic 9 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://www.youtube.com/user/MrExham"
         }
       ]
     }
@@ -220,8 +220,8 @@ gcseData.biology.boards.edexcel = {
 };
 gcseData.biology.boards.ocr = {
   boardName: "OCR Gateway (J247)",
-  pastPapersUrl: "https://ocr.org.uk",
-  specUrl: "https://ocr.org.uk",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-biology/",
+  specUrl: "https://www.ocr.org.uk/images/234594-specification-accredited-gcse-gateway-science-suite-biology-a-j247.pdf",
   papers: [
     {
       paperName: "Paper 1 (Topics B1–B3)",
@@ -233,9 +233,9 @@ gcseData.biology.boards.ocr = {
             "Compare eukaryotic and prokaryotic cells, microscopy magnification, DNA & protein synthesis.",
             "Enzymes (lock-and-key, temperature/pH effects) and aerobic vs anaerobic respiration."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/biology-revision/",
           videoLabel: "Watch OCR Gateway B1 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         },
         {
           title: "B2. Scaling Up",
@@ -243,9 +243,9 @@ gcseData.biology.boards.ocr = {
             "Diffusion, osmosis, active transport, mitosis, and stem cells.",
             "Circulatory system (heart, blood vessels) and plant transport (xylem transpiration & phloem translocation)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/biology-revision/",
           videoLabel: "Watch OCR Gateway B2 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         },
         {
           title: "B3. Organism Level Systems",
@@ -253,9 +253,9 @@ gcseData.biology.boards.ocr = {
             "Nervous system (reflex arcs, eye & brain), endocrine system, and menstrual cycle hormones.",
             "Homeostasis: Blood glucose regulation, thermoregulation, and kidney function/ADH (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/biology-revision/",
           videoLabel: "Watch OCR Gateway B3 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         }
       ]
     },
@@ -269,9 +269,9 @@ gcseData.biology.boards.ocr = {
             "Ecosystems, abiotic/biotic factors, carbon, water, and nitrogen cycles.",
             "Decomposition rates and trophic levels/pyramids of biomass (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/biology-revision/",
           videoLabel: "Watch OCR Gateway B4 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         },
         {
           title: "B5. Genes, Inheritance and Selection",
@@ -279,9 +279,9 @@ gcseData.biology.boards.ocr = {
             "Meiosis, sexual vs asexual reproduction, genetic crosses (Punnett squares), and mutations.",
             "Darwin/Wallace natural selection, speciation, and evidence for evolution."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/biology-revision/",
           videoLabel: "Watch OCR Gateway B5 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         },
         {
           title: "B6. Global Challenges",
@@ -289,9 +289,9 @@ gcseData.biology.boards.ocr = {
             "Quadrats & transects, biodiversity, food security, selective breeding, and genetic engineering.",
             "Communicable vs non-communicable diseases, immunity, vaccines, and monoclonal antibodies."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/biology-revision/",
           videoLabel: "Watch OCR Gateway B6 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/MrExham"
         }
       ]
     }
@@ -305,8 +305,8 @@ gcseData.chemistry = {
 
 gcseData.chemistry.boards.aqa = {
   boardName: "AQA (8462)",
-  pastPapersUrl: "https://aqa.org.uk",
-  specUrl: "https://aqa.org.uk",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-chemistry/",
+  specUrl: "https://www.aqa.org.uk/subjects/chemistry/gcse/chemistry-8462/specification",
   papers: [
     {
       paperName: "Paper 1 (Topics 1–5)",
@@ -320,9 +320,9 @@ gcseData.chemistry.boards.aqa = {
             "Group 7 (Halogens) get less reactive down the group because it is harder to gain an incoming electron.",
             "Separation techniques: Filtration, crystallisation, simple/fractional distillation, and chromatography."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch FreeScienceLessons: Atomic Structure",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "2. Bonding, Structure & Properties",
@@ -331,9 +331,9 @@ gcseData.chemistry.boards.aqa = {
             "Diamond has 4 covalent bonds per carbon (hard, doesn't conduct); Graphite has 3 covalent bonds with delocalised electrons between layers (soft, conducts electricity).",
             "Metals conduct heat and electricity due to delocalised electrons moving through the giant metallic lattice."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch FreeScienceLessons: Bonding",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "3. Quantitative Chemistry",
@@ -342,9 +342,9 @@ gcseData.chemistry.boards.aqa = {
             "Concentration (mol/dm³) = Moles ÷ Volume (dm³) (divide cm³ by 1,000 to get dm³).",
             "Triple only: Percentage yield, Atom economy = (Mr of desired product ÷ Sum of Mr of all reactants) × 100, and gas volume (1 mole = 24 dm³ at RTP)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch FreeScienceLessons: Quantitative Chemistry",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "4. Chemical Changes",
@@ -353,9 +353,9 @@ gcseData.chemistry.boards.aqa = {
             "Required Practical: Making soluble salts (reacting excess insoluble base with acid, filtering, and crystallising) and Titrations (Triple).",
             "Electrolysis: Positive cations move to the negative cathode (reduction); negative anions move to the positive anode (oxidation)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch FreeScienceLessons: Chemical Changes",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "5. Energy Changes",
@@ -364,9 +364,9 @@ gcseData.chemistry.boards.aqa = {
             "Bond energy calculation: Energy change = Sum of bonds broken (reactants) − Sum of bonds formed (products).",
             "Triple only: Chemical cells, batteries, and hydrogen fuel cells (2H₂ + O₂ → 2H₂O)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch FreeScienceLessons: Energy Changes",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         }
       ]
     },
@@ -381,9 +381,9 @@ gcseData.chemistry.boards.aqa = {
             "Required Practical: Disappearing cross (sodium thiosulfate + HCl) and measuring gas syringe volume.",
             "Le Chatelier's Principle (Higher): A reversible system shifts to oppose any change in temperature, pressure, or concentration."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch FreeScienceLessons: Rates of Reaction",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "7. Organic Chemistry",
@@ -392,9 +392,9 @@ gcseData.chemistry.boards.aqa = {
             "Fractional distillation separates crude oil by boiling point; Cracking breaks long alkanes into shorter alkanes + alkenes.",
             "Triple only: Alcohols (-OH), Carboxylic acids (-COOH), esters, addition polymerisation, and condensation polymerisation (polyesters, DNA, proteins)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch FreeScienceLessons: Organic Chemistry",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "8. Chemical Analysis",
@@ -403,9 +403,9 @@ gcseData.chemistry.boards.aqa = {
             "Gas tests: Hydrogen (squeaky pop), Oxygen (relights glowing splint), CO₂ (turns limewater cloudy), Chlorine (bleaches damp litmus paper).",
             "Triple only: Flame tests (Li⁺ crimson, Na⁺ yellow, K⁺ lilac, Ca²⁺ orange-red, Cu²⁺ green), NaOH precipitate tests, and halide/sulfate/carbonate ion tests."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch FreeScienceLessons: Chemical Analysis",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "9. Chemistry of the Atmosphere",
@@ -414,9 +414,9 @@ gcseData.chemistry.boards.aqa = {
             "Greenhouse gases (CO₂, methane, water vapour) absorb long-wavelength infrared radiation reflected from Earth.",
             "Pollutants: Carbon monoxide (toxic, incomplete combustion), sulfur dioxide & nitrogen oxides (acid rain), particulates (global dimming)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch FreeScienceLessons: Atmosphere",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "10. Using Resources",
@@ -425,9 +425,9 @@ gcseData.chemistry.boards.aqa = {
             "Life Cycle Assessments (LCAs) evaluate environmental impact across raw materials, manufacture, use, and disposal.",
             "Triple only: Corrosion/rusting prevention, alloys, ceramics/polymers/composites, and the Haber process (N₂ + 3H₂ ⇌ 2NH₃ at 450°C, 200 atm, iron catalyst)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch FreeScienceLessons: Using Resources",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         }
       ]
     }
@@ -436,8 +436,8 @@ gcseData.chemistry.boards.aqa = {
 
 gcseData.chemistry.boards.edexcel = {
   boardName: "Edexcel (1CH0)",
-  pastPapersUrl: "https://pearson.com",
-  specUrl: "https://pearson.com",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-chemistry/",
+  specUrl: "https://qualifications.pearson.com/content/dam/pdf/GCSE/Science/2016/Specification/gcse-chemistry-spec.pdf",
   papers: [
     {
       paperName: "Paper 1 (Topics 1–5)",
@@ -451,7 +451,7 @@ gcseData.chemistry.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Edexcel Chemistry Topic 1",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "2. States of Matter and Mixtures",
@@ -461,7 +461,7 @@ gcseData.chemistry.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Edexcel Chemistry Topic 2",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "3. Chemical Changes",
@@ -471,7 +471,7 @@ gcseData.chemistry.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Edexcel Chemistry Topic 3",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "4. Extracting Metals and Equilibria",
@@ -481,7 +481,7 @@ gcseData.chemistry.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Edexcel Chemistry Topic 4",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "5. Separate Chemistry 1 (Triple Only)",
@@ -491,7 +491,7 @@ gcseData.chemistry.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Edexcel Chemistry Topic 5",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         }
       ]
     },
@@ -507,7 +507,7 @@ gcseData.chemistry.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Edexcel Chemistry Topic 6",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "7. Rates of Reaction and Energy Changes",
@@ -517,7 +517,7 @@ gcseData.chemistry.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Edexcel Chemistry Topic 7",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "8. Fuels and Earth Science",
@@ -527,7 +527,7 @@ gcseData.chemistry.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Edexcel Chemistry Topic 8",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "9. Separate Chemistry 2 (Triple Only)",
@@ -537,7 +537,7 @@ gcseData.chemistry.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Edexcel Chemistry Topic 9",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         }
       ]
     }
@@ -546,8 +546,8 @@ gcseData.chemistry.boards.edexcel = {
 
 gcseData.chemistry.boards.ocr = {
   boardName: "OCR Gateway (J248)",
-  pastPapersUrl: "https://ocr.org.uk",
-  specUrl: "https://ocr.org.uk",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-chemistry/",
+  specUrl: "https://www.ocr.org.uk/images/234598-specification-accredited-gcse-gateway-science-suite-chemistry-a-j248.pdf",
   papers: [
     {
       paperName: "Paper 1 (Topics C1–C3)",
@@ -558,9 +558,9 @@ gcseData.chemistry.boards.ocr = {
           notes: [
             "Particle model, physical vs chemical changes, atomic structure, isotopes, and history of the atom."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch OCR Gateway C1 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "C2. Elements, Compounds and Mixtures",
@@ -568,9 +568,9 @@ gcseData.chemistry.boards.ocr = {
             "Purity, separation techniques (filtration, crystallisation, distillation, chromatography), and periodic table trends.",
             "Ionic, covalent, and metallic bonding, properties of giant lattices, and nanoparticles (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch OCR Gateway C2 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "C3. Chemical Reactions",
@@ -578,9 +578,9 @@ gcseData.chemistry.boards.ocr = {
             "Moles, empirical formula, conservation of mass, exothermic/endothermic energy profiles, and bond energies.",
             "Acids, alkalis, neutralisation, redox reactions (OIL RIG), and electrolysis."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch OCR Gateway C3 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         }
       ]
     },
@@ -594,27 +594,27 @@ gcseData.chemistry.boards.ocr = {
             "Group 1, Group 7, Group 0, and transition metals (Triple).",
             "Qualitative ion tests: Flame tests, NaOH precipitates, halide/sulfate/carbonate tests, and instrumental analysis."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch OCR Gateway C4 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "C5. Monitoring and Controlling Reactions",
           notes: [
             "Titrations, atom economy, percentage yield, molar gas volume, rates of reaction, and Le Chatelier's Principle."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch OCR Gateway C5 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "C6. Global Challenges",
           notes: [
             "Extracting metals, LCAs, Haber process, crude oil, alkanes/alkenes, alcohols, carboxylic acids, polymers, and Earth's atmosphere."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/chemistry-revision/",
           videoLabel: "Watch OCR Gateway C6 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         }
       ]
     }
