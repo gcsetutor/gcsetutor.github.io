@@ -1325,3 +1325,312 @@ gcseData.english.boards.edexcel = {
     }
   ]
 };
+
+gcseData.compsci = {
+  name: "Computer Science",
+  boards: {}
+};
+
+gcseData.compsci.boards.ocr = {
+  boardName: "OCR (J277)",
+  pastPapersUrl: "https://ocr.org.uk",
+  specUrl: "https://ocr.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1: Computer Systems",
+      details: "1 hr 30 mins • 80 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "1.1–1.2 Systems Architecture, Memory & Storage",
+          notes: [
+            "Fetch-Decode-Execute cycle: MAR holds address, MDR holds data/instruction, PC increments to next instruction, ACC stores ALU results.",
+            "CPU performance depends on clock speed, cache size (faster than RAM, holds frequently used instructions), and number of cores.",
+            "RAM is volatile (loses data without power, stores running programs); ROM is non-volatile (stores BIOS/bootstrap).",
+            "Binary/Hex conversions & file sizes: Sound = sample rate × bit depth × duration; Image = width × height × colour depth."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Craig'n'Dave: OCR Paper 1 Systems",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "1.3–1.4 Networks & Network Security",
+          notes: [
+            "Star topology uses a central switch (no data collisions, single cable break only affects one device); Mesh has no single point of failure.",
+            "Protocols: TCP/IP (4 layers: Application, Transport, Internet, Link), HTTP/HTTPS, FTP, POP, IMAP, SMTP.",
+            "Threats & prevention: SQL injection (prevent with input sanitisation), phishing, malware, firewalls, encryption, and MAC address filtering."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Craig'n'Dave: OCR Networks & Security",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "1.5–1.6 Systems Software & Ethical/Legal Impacts",
+          notes: [
+            "OS functions: User interface, memory management/multitasking, peripheral/driver management, user management, and file management.",
+            "UK Legislation: Data Protection Act 2018, Computer Misuse Act 1990 (hacking/malware), Copyright Designs and Patents Act 1988, Open Source vs Proprietary software."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Craig'n'Dave: OCR Software & Ethics",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2: Computational Thinking & Algorithms",
+      details: "1 hr 30 mins • 80 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "2.1 Algorithms (Searching & Sorting)",
+          notes: [
+            "Binary search requires an ORDERED list and repeatedly halves the search space (much faster than linear search on large lists).",
+            "Sorting algorithms: Bubble sort (swaps adjacent pairs, simple but slow), Merge sort (divide and conquer, fast on large lists), Insertion sort (inserts items into sorted sub-list)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Craig'n'Dave: OCR Algorithms",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "2.2–2.3 Programming & Robust Programs",
+          notes: [
+            "Know 1D and 2D arrays, string manipulation, file handling (openRead, openWrite, readLine, writeLine, close), and SQL (SELECT, FROM, WHERE).",
+            "Defensive design: Input validation (range, length, presence, format checks), authentication, maintainability (indentation, comments, meaningful variable names)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Craig'n'Dave: OCR Programming",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "2.4–2.5 Boolean Logic & IDEs",
+          notes: [
+            "Logic gates & truth tables: AND (both 1), OR (either 1), NOT (inverts input). Practise writing Boolean expressions from circuit diagrams.",
+            "Translators: Compilers translate the whole program into an executable file at once; Interpreters translate and run line-by-line (easier for debugging)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Craig'n'Dave: OCR Logic & Translators",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.compsci.boards.aqa = {
+  boardName: "AQA (8525)",
+  pastPapersUrl: "https://aqa.org.uk",
+  specUrl: "https://aqa.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1: Computational Thinking & Programming",
+      details: "2 hrs • 90 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "3.1–3.2 Algorithms & Programming",
+          notes: [
+            "Trace tables: Track every variable column by column on each loop iteration—never skip steps.",
+            "Linear vs Binary search: Binary search halves a sorted list each step; Merge sort is faster than Bubble sort on large datasets.",
+            "Subroutines (functions return a value; procedures do not), local vs global variables, and 1D/2D arrays/lists."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Craig'n'Dave: AQA Paper 1 Algorithms",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2: Computing Concepts",
+      details: "1 hr 45 mins • 90 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "3.3–3.4 Data Representation & Computer Systems",
+          notes: [
+            "Binary shifts: Left shift multiplies by 2ⁿ; right shift divides by 2ⁿ (integer division). Overflow occurs when a result exceeds 8 bits (> 255).",
+            "Huffman coding (lossless compression using frequency trees) vs Run-Length Encoding (RLE).",
+            "Boolean logic: Combine NOT, AND, OR, and XOR gates into truth tables and logic expressions."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Craig'n'Dave: AQA Data & Systems",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "3.5–3.8 Networks, Cyber Security, SQL & Impacts",
+          notes: [
+            "4-layer TCP/IP model (Application, Transport, Internet, Link) and protocols (HTTPS, SMTP, IMAP, FTP).",
+            "Cyber security: Social engineering (blagging, phishing, pharming), penetration testing, and biometric/2FA authentication.",
+            "Relational databases & SQL: Primary keys uniquely identify records; foreign keys link tables (SELECT, FROM, WHERE, ORDER BY)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Craig'n'Dave: AQA Networks & SQL",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.geography = {
+  name: "Geography",
+  boards: {}
+};
+
+gcseData.geography.boards.aqa = {
+  boardName: "AQA (8035)",
+  pastPapersUrl: "https://aqa.org.uk",
+  specUrl: "https://aqa.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1: Living with the Physical Environment",
+      details: "1 hr 30 mins • 88 marks • 35% of GCSE",
+      subtopics: [
+        {
+          title: "1. The Challenge of Natural Hazards",
+          notes: [
+            "Tectonic hazards: Compare primary vs secondary effects and immediate vs long-term responses using two named earthquakes (e.g. Chile vs Nepal).",
+            "Tropical storms: Form over oceans ≥ 27°C; Coriolis force creates spin. Know monitoring, prediction, protection, and planning.",
+            "Climate change: Distinguish natural causes (orbital changes, volcanic activity, solar output) from human causes (fossil fuels, agriculture, deforestation) and mitigation vs adaptation."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA Paper 1: Natural Hazards",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "2. The Living World",
+          notes: [
+            "Tropical rainforests: Nutrient cycling (leaching), biodiversity, adaptations (drip-tip leaves, buttress roots), and causes/impacts of deforestation (e.g. Malaysia/Amazon).",
+            "Hot deserts OR Cold environments (know your school's chosen option): Opportunities for economic development vs challenges (extreme temperatures, inaccessibility) and sustainable management."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA Paper 1: Living World",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "3. Physical Landscapes in the UK",
+          notes: [
+            "Coasts & Rivers (know your two chosen options): Memorise step-by-step formation sequences for landforms (e.g. headlands/bays, stacks, meanders, ox-bow lakes, waterfalls).",
+            "Hard vs soft engineering: Always weigh financial cost, environmental impact, and long-term sustainability for 6- and 9-mark evaluation questions."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA Paper 1: Coasts & Rivers",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2: Challenges in the Human Environment",
+      details: "1 hr 30 mins • 88 marks • 35% of GCSE",
+      subtopics: [
+        {
+          title: "4. Urban Issues and Challenges",
+          notes: [
+            "NEE/LIC city case study (e.g. Rio de Janeiro / Lagos) + UK city case study (e.g. London / Bristol / Manchester).",
+            "Structure 9-mark urban answers using Social, Economic, and Environmental opportunities and challenges, backed up with specific facts/figures."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA Paper 2: Urban Issues",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "5. The Changing Economic World",
+          notes: [
+            "Development indicators (GNI per capita, HDI, birth/death rates) and the Demographic Transition Model (DTM).",
+            "NEE rapid economic development case study (e.g. Nigeria / India: role of TNCs, aid, environmental impacts) + UK post-industrial economy & North-South divide."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA Paper 2: Economic World",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "6. The Challenge of Resource Management",
+          notes: [
+            "UK provision of food, water, and energy (food miles, water transfer schemes, changing UK energy mix).",
+            "Global option (Food, Water, or Energy): Focus on strategies to increase supply and sustainable local schemes in an LIC/NEE."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA Paper 2: Resource Management",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 3: Geographical Applications",
+      details: "1 hr 30 mins • 76 marks • 30% of GCSE",
+      subtopics: [
+        {
+          title: "7. Issue Evaluation & Fieldwork",
+          notes: [
+            "Pre-release Issue Evaluation: Always make a clear decision ('Yes' or 'No'), support it with evidence from the resource booklet, and acknowledge/counter the alternative view.",
+            "Fieldwork (Physical & Human): Know your hypotheses, sampling methods (random, systematic, stratified), risk assessments, data presentation limitations, and conclusions."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch AQA Paper 3: Fieldwork & Issue Evaluation",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.geography.boards.edexcel = {
+  boardName: "Edexcel B (1GB0)",
+  pastPapersUrl: "https://pearson.com",
+  specUrl: "https://pearson.com",
+  papers: [
+    {
+      paperName: "Paper 1: Global Geographical Issues",
+      details: "1 hr 30 mins • 94 marks • 37.5% of GCSE",
+      subtopics: [
+        {
+          title: "1. Hazardous Earth",
+          notes: [
+            "Global atmospheric circulation (Hadley, Ferrel, Polar cells) and how it drives tropical cyclones and arid zones.",
+            "Compare tectonic hazards (earthquakes/volcanoes) and tropical cyclones in a developed country vs a developing/emerging country."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel B Paper 1: Hazardous Earth",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "2–3. Development Dynamics & Urbanising World",
+          notes: [
+            "Frank's Dependency Theory vs Rostow's Modernisation Theory, plus an emerging country case study (e.g. India).",
+            "Megacity case study (e.g. Mumbai): Rapid rural-to-urban migration, informal housing (Dharavi), and bottom-up vs top-down development."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel B Paper 1: Development & Megacities",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2: UK Geographical Issues",
+      details: "1 hr 30 mins • 94 marks • 37.5% of GCSE",
+      subtopics: [
+        {
+          title: "4–6. UK Physical, Human & Fieldwork",
+          notes: [
+            "UK's evolving physical landscape: Geology, coastal erosion/management, and river processes/flooding.",
+            "UK's evolving human landscape: Dynamic UK city case study (e.g. London) + physical and human fieldwork investigations."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel B Paper 2: UK Landscapes",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 3: People and Environment Issues",
+      details: "1 hr 30 mins • 64 marks • 25% of GCSE",
+      subtopics: [
+        {
+          title: "7–9. Biosphere, Forests, Energy & Decision-Making",
+          notes: [
+            "People and the biosphere, tropical rainforest vs taiga biomes, and consuming energy resources (fossil fuels vs renewables).",
+            "12-mark Decision-Making Exercise (DME): Synthesise data across the resource booklet, justify your chosen option, and evaluate why the rejected options are weaker."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel B Paper 3: DME Guide",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
