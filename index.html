@@ -3,21 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GCSE Top-Band Revision</title>
+  <title>GCSE Revision</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
+  <header class="site-header">
     <div class="container">
-      <h1 onclick="goHome()">GCSE Top-Band Revision</h1>
-      <p class="subtitle">Distraction-free specs, Grade 7–9 notes, and past papers.</p>
+      <h1 onclick="goHome()">GCSE Revision</h1>
     </div>
   </header>
 
-  <nav class="navbar">
-    <div class="container nav-flex" id="subject-nav"></div>
-  </nav>
+  <div class="utility-bar">
+    <div class="container utility-flex">
+      <div class="search-wrap">
+        <label for="search-input">SEARCH</label>
+        <input type="text" id="search-input" placeholder="Search topics, papers, subjects..." oninput="handleSearch(this.value)">
+      </div>
+      <button class="revise-link-btn" onclick="showHowToRevise()">How to revise</button>
+    </div>
+  </div>
 
   <main class="container" id="app-content"></main>
 
