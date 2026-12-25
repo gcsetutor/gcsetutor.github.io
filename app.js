@@ -1,56 +1,115 @@
-const navContainer = document.getElementById("subject-nav");
 const appContent = document.getElementById("app-content");
+const searchInput = document.getElementById("search-input");
 
-function initNav() {
-  navContainer.innerHTML = "";
+// Home Screen (Description Box + 2-Column Subject Grid)
+function goHome() {
+  if (searchInput) searchInput.value = "";
+
+  let tilesHtml = "";
   for (const subjectKey in gcseData) {
     const subject = gcseData[subjectKey];
-    const dropdown = document.createElement("div");
-    dropdown.className = "dropdown";
-
-    const btn = document.createElement("button");
-    btn.className = "dropbtn";
-    btn.textContent = subject.name + " ▾";
-
-    const dropdownContent = document.createElement("div");
-    dropdownContent.className = "dropdown-content";
+    let boardsHtml = "";
 
     for (const boardKey in subject.boards) {
-      const boardBtn = document.createElement("button");
-      boardBtn.textContent = subject.boards[boardKey].boardName;
-      boardBtn.onclick = () => showBoardPage(subjectKey, boardKey);
-      dropdownContent.appendChild(boardBtn);
+      const board = subject.boards[boardKey];
+      boardsHtml += `
+        <button class="board-pill" onclick="showBoardPage('${subjectKey}', '${boardKey}')">
+          ${board.boardName}
+        </button>
+      `;
     }
 
-    dropdown.appendChild(btn);
-    dropdown.appendChild(dropdownContent);
-    navContainer.appendChild(dropdown);
+    tilesHtml += `
+      <div class="subject-tile">
+        <div class="subject-title-btn">${subject.name}</div>
+        <div class="board-pills">${boardsHtml}</div>
+      </div>
+    `;
   }
+
+  appContent.innerHTML = `
+    <div class="description-box">
+      <p>Welcome to <strong>GCSE Revision</strong> — a distraction-free hub built to help you find specification-aligned notes, past papers, mark schemes, and high-yield videos faster. Pick your subject and exam board below, or search any topic at the top.</p>
+    </div>
+    <div class="subject-grid">
+      ${tilesHtml}
+    </div>
+  `;
+  window.scrollTo(0, 0);
 }
 
-function goHome() {
+// Dedicated "How to revise" Page (from wireframe)
+function showHowToRevise() {
+  if (searchInput) searchInput.value = "";
+
   appContent.innerHTML = `
-    <div class="card" style="margin-bottom: 1.5rem;">
-      <h3>How to Reach Grades 7–9</h3>
-      <p style="color: var(--muted);">Select a subject and exam board from the bar above. Every subtopic is mapped to your specification so you can revise with active recall instead of passive reading.</p>
+    <button class="back-btn" onclick="goHome()">← Back to Subjects</button>
+    <h2 style="margin-top:0;">How to revise</h2>
+
+    <div class="description-box">
+      <p>Top-band (Grade 7–9) students do not rely on passive re-reading or highlighting. Effective revision forces your brain to retrieve information and trains you to write in exact mark-scheme language.</p>
     </div>
+
     <div class="grid">
       <div class="card">
-        <h3>1. Active Recall (Blurting)</h3>
-        <p style="color: var(--muted); font-size: 0.92rem;">Close your notes and write down everything you remember on a blank page, then fill in the gaps in a different colour using the specification.</p>
+        <h3>1. Active Recall & Blurting</h3>
+        <p style="color: var(--muted); font-size: 0.92rem;">Pick one subtopic, close your notes, and write everything you know on a blank sheet. Open the Grade 7–9 notes on this site and fill in missing points in a different colour.</p>
       </div>
       <div class="card">
-        <h3>2. Mark Scheme Language</h3>
-        <p style="color: var(--muted); font-size: 0.92rem;">Examiners look for exact keywords. Complete topic questions under timed conditions and study the exact phrasing in the mark scheme.</p>
+        <h3>2. Past Papers & Mark Schemes</h3>
+        <p style="color: var(--muted); font-size: 0.92rem;">Complete PMT topic questions under timed conditions. Mark strictly using the official mark scheme—highlight exact phrases underlined or bolded by examiners.</p>
       </div>
       <div class="card">
-        <h3>3. Target Weak Areas</h3>
-        <p style="color: var(--muted); font-size: 0.92rem;">Spend 80% of your revision time on red/amber subtopics rather than reviewing content you already know.</p>
+        <h3>3. Spaced Repetition</h3>
+        <p style="color: var(--muted); font-size: 0.92rem;">Revisit weak subtopics after 1 day, 3 days, 7 days, and 21 days. Spend 80% of your time on Red/Amber topics rather than topics you already find comfortable.</p>
       </div>
+      <div class="card">
+        <h3>4. Use Your Specification</h3>
+        <p style="color: var(--muted); font-size: 0.92rem;">Every exam question is written directly from your exam board's specification. Use the links on each subject page to treat every bullet point as a checklist.</p>
+      </div>
+    </div>
+  `;
+  window.scrollTo(0, 0);
+}
+
+// Live Search Across All Subjects, Boards & Subtopics
+function handleSearch(query) {
+  const q = query.trim().toLowerCase();
+  if (!q) {
+    goHome();
+    return;
+  }
+
+  let resultsHtml = "";
+  for (const subjectKey in gcseData) {
+    const subject = gcseData[subjectKey];
+    for (const boardKey in subject.boards) {
+      const board = subject.boards[boardKey];
+      board.papers.forEach((paper, pIndex) => {
+        paper.subtopics.forEach((sub, sIndex) => {
+          const matchText = `${subject.name} ${board.boardName} ${paper.paperName} ${sub.title} ${sub.notes.join(" ")}`.toLowerCase();
+          if (matchText.includes(q)) {
+            resultsHtml += `
+              <button class="subtopic-btn" onclick="showSubtopicPage('${subjectKey}', '${boardKey}', ${pIndex}, ${sIndex})">
+                <strong>${sub.title}</strong> — <span style="color: var(--muted);">${subject.name} (${board.boardName}) • ${paper.paperName}</span> →
+              </button>
+            `;
+          }
+        });
+      });
+    }
+  }
+
+  appContent.innerHTML = `
+    <button class="back-btn" onclick="goHome()">← Clear Search</button>
+    <h2 style="margin-top:0;">Search Results for "${query}"</h2>
+    <div class="card">
+      ${resultsHtml || `<p style="color: var(--muted); margin: 0;">No matching subtopics found. Try searching a keyword like "Cell", "Quadratics", "Cold War", or "Electricity".</p>`}
     </div>
   `;
 }
 
+// Subject & Exam Board Page
 function showBoardPage(subjectKey, boardKey) {
   const subject = gcseData[subjectKey];
   const board = subject.boards[boardKey];
@@ -76,7 +135,7 @@ function showBoardPage(subjectKey, boardKey) {
   });
 
   appContent.innerHTML = `
-    <button class="back-btn" onclick="goHome()">← Home</button>
+    <button class="back-btn" onclick="goHome()">← Back to Subjects</button>
     <h2 style="margin-top:0;">${subject.name} — ${board.boardName}</h2>
     
     <div class="card" style="margin-bottom: 1.5rem;">
@@ -93,6 +152,7 @@ function showBoardPage(subjectKey, boardKey) {
   window.scrollTo(0, 0);
 }
 
+// Individual Subtopic Page
 function showSubtopicPage(subjectKey, boardKey, pIndex, sIndex) {
   const subject = gcseData[subjectKey];
   const board = subject.boards[boardKey];
@@ -129,4 +189,3 @@ function showSubtopicPage(subjectKey, boardKey, pIndex, sIndex) {
 }
 
 goHome();
-initNav();
