@@ -627,8 +627,8 @@ gcseData.physics = {
 
 gcseData.physics.boards.aqa = {
   boardName: "AQA (8463)",
-  pastPapersUrl: "https://aqa.org.uk",
-  specUrl: "https://aqa.org.uk",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-physics/",
+  specUrl: "https://www.aqa.org.uk/subjects/physics/gcse/physics-8463/specification/specification-at-a-glance",
   papers: [
     {
       paperName: "Paper 1 (Topics 1–4)",
@@ -641,9 +641,9 @@ gcseData.physics.boards.aqa = {
             "Required Practical: Specific Heat Capacity (ΔE = m c Δθ) and Thermal Insulation (Triple).",
             "Renewable vs non-renewable energy resources: know reliability, environmental impact, and start-up times."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch FreeScienceLessons: Energy",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "2. Electricity",
@@ -652,9 +652,9 @@ gcseData.physics.boards.aqa = {
             "Required Practicals: Resistance of a wire (length vs resistance) and I-V characteristics (ohmic resistor, filament lamp, diode).",
             "Key equations: Q = It, V = IR, P = VI = I²R, E = QV. Triple: Static electricity and electric fields."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch FreeScienceLessons: Electricity",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "3. Particle Model of Matter",
@@ -663,9 +663,9 @@ gcseData.physics.boards.aqa = {
             "Internal energy = total kinetic + potential energy of all particles. During a state change, temperature stays constant because potential energy changes.",
             "Specific Latent Heat (E = mL) and gas pressure (Boyle's Law for Triple: pV = constant)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch FreeScienceLessons: Particle Model",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "4. Atomic Structure",
@@ -674,9 +674,9 @@ gcseData.physics.boards.aqa = {
             "Radiation types: Alpha (helium nucleus, stopped by paper, highly ionising), Beta (fast electron, stopped by aluminium), Gamma (EM wave, reduced by thick lead).",
             "Half-life is the time taken for the number of undecayed nuclei (or count rate) to halve. Triple: Nuclear fission and fusion."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch FreeScienceLessons: Atomic Structure",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         }
       ]
     },
@@ -691,9 +691,9 @@ gcseData.physics.boards.aqa = {
             "Required Practicals: Force and extension (Hooke's Law, F = ke) and Acceleration (F = ma with light gates/trolley).",
             "Stopping distance = Thinking distance + Braking distance. Higher: Momentum (p = mv). Triple: Moments, levers, gears, and fluid pressure."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch FreeScienceLessons: Forces",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "6. Waves",
@@ -702,9 +702,9 @@ gcseData.physics.boards.aqa = {
             "Wave speed: v = f λ. Required Practicals: Ripple tank, waves on a string, and Leslie cube (infrared radiation).",
             "EM Spectrum (low to high frequency): Radio, Micro, Infrared, Visible, UV, X-ray, Gamma. Triple: Lenses, reflection/refraction, sound/ultrasound, black body radiation."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch FreeScienceLessons: Waves",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "7. Magnetism and Electromagnetism",
@@ -712,9 +712,9 @@ gcseData.physics.boards.aqa = {
             "Fleming's Left-Hand Rule (Motor Effect): Thumb = Motion/Force, First finger = Field (N to S), Second finger = Current (+ to −). F = B I l.",
             "Triple only: Generator effect (induced potential), alternators (AC) vs dynamos (DC), microphones, loudspeakers, and transformers (Vp/Vs = Np/Ns)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch FreeScienceLessons: Magnetism",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         },
         {
           title: "8. Space Physics (Triple Only)",
@@ -723,9 +723,9 @@ gcseData.physics.boards.aqa = {
             "Circular orbits: Gravity provides centripetal force; constant speed, changing velocity (direction changes).",
             "Red-shift proves distant galaxies are moving away faster, providing evidence for the Big Bang theory and dark energy."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch FreeScienceLessons: Space Physics",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Freesciencelessons"
         }
       ]
     }
@@ -734,8 +734,8 @@ gcseData.physics.boards.aqa = {
 
 gcseData.physics.boards.edexcel = {
   boardName: "Edexcel (1PH0)",
-  pastPapersUrl: "https://pearson.com",
-  specUrl: "https://pearson.com",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-physics/",
+  specUrl: "https://qualifications.pearson.com/content/dam/pdf/GCSE/Science/2016/Specification/gcse-physics-spec.pdf",
   papers: [
     {
       paperName: "Paper 1 (Topics 1–7)",
@@ -747,27 +747,27 @@ gcseData.physics.boards.edexcel = {
             "Distance-time and velocity-time graphs (gradient = acceleration; area under v-t graph = distance).",
             "Newton's 1st, 2nd (F = ma), and 3rd laws, Core Practical on force, mass, and acceleration, and momentum (p = mv)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch Edexcel Physics Motion & Forces",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "3. Conservation of Energy",
           notes: [
             "GPE (ΔGPE = mgh), Kinetic Energy (KE = ½mv²), Sankey diagrams, efficiency, and renewable/non-renewable energy resources."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch Edexcel Physics Energy",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "4–5. Waves, Light & EM Spectrum",
           notes: [
             "Wave speed (v = fλ), Core Practical on wave speed in solids and liquids, refraction, lenses (Triple), and EM spectrum uses/dangers."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch Edexcel Physics Waves & Light",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "6–7. Radioactivity & Astronomy",
@@ -775,9 +775,9 @@ gcseData.physics.boards.edexcel = {
             "Alpha, beta, gamma decay equations, half-life, background radiation, nuclear fission and fusion (Triple).",
             "Astronomy (Triple only): Solar system, star life cycle, red-shift, Big Bang vs Steady State theory."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch Edexcel Physics Radioactivity & Space",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         }
       ]
     },
@@ -790,36 +790,36 @@ gcseData.physics.boards.edexcel = {
           notes: [
             "Work done (E = Fd), power (P = E ÷ t), vector diagrams, and Triple: Moments (M = Fd), levers, and gears."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch Edexcel Physics Work & Moments",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "10–11. Electricity, Circuits & Static Electricity",
           notes: [
             "Series & parallel circuits, Core Practical on I-V characteristics, electrical power (P = IV), mains safety, and static electricity (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch Edexcel Physics Electricity",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "12–13. Magnetism & Electromagnetic Induction",
           notes: [
             "Magnetic fields, Fleming's Left-Hand Rule (F = BIl), motors, electromagnetic induction, generators, and transformers (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch Edexcel Physics Magnetism",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "14–15. Particle Model & Forces and Matter",
           notes: [
             "Density (Core Practical), specific heat capacity, specific latent heat, gas pressure/Kelvin scale, Hooke's Law (Core Practical), and fluid pressure (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/physics-revision/",
           videoLabel: "Watch Edexcel Physics Particle Model",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         }
       ]
     }
@@ -828,8 +828,8 @@ gcseData.physics.boards.edexcel = {
 
 gcseData.physics.boards.ocr = {
   boardName: "OCR Gateway (J249)",
-  pastPapersUrl: "https://ocr.org.uk",
-  specUrl: "https://ocr.org.uk",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-physics/",
+  specUrl: "https://www.ocr.org.uk/Images/234600-specification-accredited-gcse-gateway-science-suite-physics-a-j249.pdf",
   papers: [
     {
       paperName: "Paper 1 (Topics P1–P4)",
@@ -840,36 +840,36 @@ gcseData.physics.boards.ocr = {
           notes: [
             "Atomic structure history, density (ρ = m ÷ V), specific heat capacity, specific latent heat, and gas pressure/temperature relationships."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/past-papers/gcse-physics/",
           videoLabel: "Watch OCR Gateway P1 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "P2. Forces",
           notes: [
             "Motion graphs, Newton's Laws (F = ma), momentum (p = mv), Hooke's Law (F = kx), moments, gears, and fluid pressure (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/past-papers/gcse-physics/",
           videoLabel: "Watch OCR Gateway P2 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "P3. Electricity",
           notes: [
             "Static electricity & electric fields (Triple), series & parallel circuits, V = IR, I-V characteristics, and power (P = IV)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/past-papers/gcse-physics/",
           videoLabel: "Watch OCR Gateway P3 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "P4. Magnetism and Magnetic Fields",
           notes: [
             "Permanent & induced magnets, solenoids, Fleming's Left-Hand Rule (F = BIl), motors, generators, microphones, and transformers (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/past-papers/gcse-physics/",
           videoLabel: "Watch OCR Gateway P4 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         }
       ]
     },
@@ -882,36 +882,36 @@ gcseData.physics.boards.ocr = {
           notes: [
             "Wave speed (v = fλ), reflection, refraction, sound/ultrasound, seismic waves, lenses, and colour/black body radiation (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/past-papers/gcse-physics/",
           videoLabel: "Watch OCR Gateway P5 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "P6. Radioactivity",
           notes: [
             "Alpha, beta, gamma decay equations, half-life, contamination vs irradiation, nuclear fission, and nuclear fusion (Triple)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/past-papers/gcse-physics/",
           videoLabel: "Watch OCR Gateway P6 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "P7. Energy",
           notes: [
             "Work done, Ek = ½mv², Ep = mgh, power, efficiency, thermal insulation, and national/global energy resources."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/past-papers/gcse-physics/",
           videoLabel: "Watch OCR Gateway P7 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         },
         {
           title: "P8. Global Challenges",
           notes: [
             "Stopping distances, car safety features, National Grid, and Space Physics (Triple: star life cycle, red-shift, Big Bang theory)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/past-papers/gcse-physics/",
           videoLabel: "Watch OCR Gateway P8 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@ScienceShorts"
         }
       ]
     }
@@ -925,8 +925,8 @@ gcseData.maths = {
 
 gcseData.maths.boards.edexcel = {
   boardName: "Edexcel (1MA1)",
-  pastPapersUrl: "https://pearson.com",
-  specUrl: "https://pearson.com",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-maths/",
+  specUrl: "https://qualifications.pearson.com/content/dam/pdf/GCSE/mathematics/2015/specification-and-sample-assesment/gcse-maths-2015-specification.pdf",
   papers: [
     {
       paperName: "Paper 1 (Non-Calculator)",
@@ -940,7 +940,7 @@ gcseData.maths.boards.edexcel = {
             "Recurring decimals to fractions: Let x = decimal, multiply by 10/100/1000 to align recurring digits, subtract, and simplify.",
             "Upper & lower bounds: Half the unit of accuracy above and below; for division (a ÷ b), Upper Bound = UB(a) ÷ LB(b)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-edexcel/",
           videoLabel: "Watch Corbettmaths: Number & Surds",
           videoUrl: "https://corbettmaths.com"
         },
@@ -952,7 +952,7 @@ gcseData.maths.boards.edexcel = {
             "Iteration (Higher): Rearrange f(x) = 0 to make x the subject, substitute x₀ into ANS on your calculator, and press equals repeatedly.",
             "Graph transformations: y = f(x) + a shifts vertically by +a; y = f(x + a) shifts horizontally by −a."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-edexcel/",
           videoLabel: "Watch Corbettmaths: Algebra & Graphs",
           videoUrl: "https://corbettmaths.com"
         }
@@ -969,7 +969,7 @@ gcseData.maths.boards.edexcel = {
             "Direct & inverse proportion (Higher): y ∝ x² means y = kx²; y ∝ 1/√x means y = k ÷ √x. Find k first using given values.",
             "Velocity-time graphs: Gradient = acceleration; area under the graph (split into triangles and trapezia) = distance travelled."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-edexcel/",
           videoLabel: "Watch Corbettmaths: Ratio & Proportion",
           videoUrl: "https://corbettmaths.com"
         },
@@ -981,7 +981,7 @@ gcseData.maths.boards.edexcel = {
             "Circle theorems: Angle at centre = 2× angle at circumference; opposite angles in cyclic quadrilateral add to 180°; Alternate Segment Theorem.",
             "Similar shapes: Linear scale factor = k, Area scale factor = k², Volume scale factor = k³."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-edexcel/",
           videoLabel: "Watch Corbettmaths: Geometry & Trig",
           videoUrl: "https://corbettmaths.com"
         }
@@ -997,7 +997,7 @@ gcseData.maths.boards.edexcel = {
             "Vector proofs (Higher): Show two vectors are parallel by proving one is a scalar multiple of the other; show collinearity by proving parallel + sharing a common point.",
             "Enlargements with negative scale factors invert the shape through the centre of enlargement."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-edexcel/",
           videoLabel: "Watch Corbettmaths: Vectors",
           videoUrl: "https://corbettmaths.com"
         },
@@ -1008,7 +1008,7 @@ gcseData.maths.boards.edexcel = {
             "Histograms (Higher): Frequency Density = Frequency ÷ Class Width; Area of bar = Frequency.",
             "Box plots & Cumulative Frequency: Plot cumulative frequency at the UPPER class boundary; Interquartile Range (IQR) = Q3 − Q1."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-edexcel/",
           videoLabel: "Watch Corbettmaths: Probability & Stats",
           videoUrl: "https://corbettmaths.com"
         }
@@ -1019,8 +1019,8 @@ gcseData.maths.boards.edexcel = {
 
 gcseData.maths.boards.aqa = {
   boardName: "AQA (8300)",
-  pastPapersUrl: "https://aqa.org.uk",
-  specUrl: "https://aqa.org.uk",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-maths/",
+  specUrl: "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300/specification/specification-at-a-glance",
   papers: [
     {
       paperName: "Paper 1 (Non-Calculator)",
@@ -1033,7 +1033,7 @@ gcseData.maths.boards.aqa = {
             "Surds (Higher): Simplify by pulling out the largest square factor; rationalise denominators using conjugate pairs.",
             "Error intervals: Always write inequality signs as Lower Bound ≤ x < Upper Bound."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-aqa/",
           videoLabel: "Watch Corbettmaths: Number & Surds",
           videoUrl: "https://corbettmaths.com"
         },
@@ -1044,7 +1044,7 @@ gcseData.maths.boards.aqa = {
             "Composite & inverse functions (Higher): For fg(x), substitute g(x) into f(x); for f⁻¹(x), swap x and y and rearrange.",
             "Algebraic proof: Represent even numbers as 2n, odd numbers as 2n + 1, and consecutive integers as n, n + 1, n + 2."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-aqa/",
           videoLabel: "Watch Corbettmaths: Algebra & Functions",
           videoUrl: "https://corbettmaths.com"
         }
@@ -1060,7 +1060,7 @@ gcseData.maths.boards.aqa = {
             "Compound interest & depreciation: Initial Value × (Multiplier)ⁿ.",
             "Gradient of a curve (Higher): Draw a tangent at the given point and calculate Change in y ÷ Change in x to estimate instantaneous rate of change."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-aqa/",
           videoLabel: "Watch Corbettmaths: Ratio & Rates",
           videoUrl: "https://corbettmaths.com"
         },
@@ -1070,7 +1070,7 @@ gcseData.maths.boards.aqa = {
             "Circle theorems: Always state the exact theorem wording in 'give a reason' questions (e.g. 'Angle in a semicircle is 90°').",
             "3D Trigonometry & Pythagoras (Higher): Break 3D shapes into two right-angled 2D triangles—find the base diagonal first."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-aqa/",
           videoLabel: "Watch Corbettmaths: Geometry & Trig",
           videoUrl: "https://corbettmaths.com"
         }
@@ -1086,7 +1086,7 @@ gcseData.maths.boards.aqa = {
             "Combinations of transformations: Always describe single transformations fully (e.g. 'Rotation, 90° clockwise, centre (0, 0)').",
             "Vector geometry (Higher): Express paths using given column vectors or letters, paying strict attention to arrow directions."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-aqa/",
           videoLabel: "Watch Corbettmaths: Vectors & Transformations",
           videoUrl: "https://corbettmaths.com"
         },
@@ -1096,7 +1096,7 @@ gcseData.maths.boards.aqa = {
             "Venn diagrams & set notation: A ∩ B means intersection (both A and B); A ∪ B means union (A or B or both); A' means not A.",
             "Capture-recapture: Total population ≈ (First sample × Second sample) ÷ Marked in second sample."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-aqa/",
           videoLabel: "Watch Corbettmaths: Probability & Stats",
           videoUrl: "https://corbettmaths.com"
         }
@@ -1107,8 +1107,8 @@ gcseData.maths.boards.aqa = {
 
 gcseData.maths.boards.ocr = {
   boardName: "OCR (J560)",
-  pastPapersUrl: "https://ocr.org.uk",
-  specUrl: "https://ocr.org.uk",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-maths/",
+  specUrl: "https://www.ocr.org.uk/qualifications/gcse/mathematics-j560-from-2015/specification-at-a-glance/",
   papers: [
     {
       paperName: "Paper 4 (Higher Calculator)",
@@ -1121,7 +1121,7 @@ gcseData.maths.boards.ocr = {
             "Upper & lower bounds: For subtraction (a − b), Upper Bound = UB(a) − LB(b).",
             "Standard form: Always write answers as A × 10ⁿ where 1 ≤ A < 10."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-ocr/",
           videoLabel: "Watch Corbettmaths: Number & Bounds",
           videoUrl: "https://corbettmaths.com"
         },
@@ -1131,7 +1131,7 @@ gcseData.maths.boards.ocr = {
             "Equation of a circle (Higher): x² + y² = r² (centre at origin, radius r). To find the tangent at a point, find the radius gradient first, then take its negative reciprocal.",
             "Quadratic inequalities (Higher): Sketch the parabola, find the roots, and shade above (> 0) or below (< 0) the x-axis."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-ocr/",
           videoLabel: "Watch Corbettmaths: Algebra & Circles",
           videoUrl: "https://corbettmaths.com"
         }
@@ -1147,7 +1147,7 @@ gcseData.maths.boards.ocr = {
             "Direct & inverse proportion: Set up an equation with constant k, substitute known values to solve for k, then answer the question.",
             "Density, pressure, and speed: Always convert units first (e.g. minutes to hours by dividing by 60)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-ocr/",
           videoLabel: "Watch Corbettmaths: Ratio & Proportion",
           videoUrl: "https://corbettmaths.com"
         },
@@ -1157,7 +1157,7 @@ gcseData.maths.boards.ocr = {
             "Exact trig values: Know sin, cos, and tan for 0°, 30°, 45°, 60°, and 90° without a calculator.",
             "Arc length = (θ ÷ 360) × πd; Sector area = (θ ÷ 360) × πr². Leave answers in terms of π on Non-Calculator."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-ocr/",
           videoLabel: "Watch Corbettmaths: Geometry & Trig",
           videoUrl: "https://corbettmaths.com"
         }
@@ -1173,7 +1173,7 @@ gcseData.maths.boards.ocr = {
             "Loci & constructions: Keep compass arcs visible—examiners award marks specifically for construction lines.",
             "Vector geometry: Use ratio splits along lines carefully (e.g. a 2:3 split means 2/5 and 3/5 of the vector)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-ocr/",
           videoLabel: "Watch Corbettmaths: Vectors & Loci",
           videoUrl: "https://corbettmaths.com"
         },
@@ -1183,7 +1183,7 @@ gcseData.maths.boards.ocr = {
             "Histograms: Area of each bar represents frequency; use a known bar to calculate the vertical Frequency Density scale.",
             "Tree diagrams & algebraic probability: Set up an equation from the given final probability and solve the resulting quadratic."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/maths-revision/gcse-questions-ocr/",
           videoLabel: "Watch Corbettmaths: Probability & Stats",
           videoUrl: "https://corbettmaths.com"
         }
@@ -1199,8 +1199,8 @@ gcseData.english = {
 
 gcseData.english.boards.aqa = {
   boardName: "AQA (Lang & Lit)",
-  pastPapersUrl: "https://aqa.org.uk",
-  specUrl: "https://aqa.org.uk",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/",
+  specUrl: "https://www.aqa.org.uk/subjects/english/gcse/english-8700/specification",
   papers: [
     {
       paperName: "English Language (8700)",
@@ -1216,7 +1216,7 @@ gcseData.english.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Mr Salles: AQA Language Paper 1",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/MrSallesTeachesEnglish"
         },
         {
           title: "Paper 2: Writers' Viewpoints and Perspectives",
@@ -1227,7 +1227,7 @@ gcseData.english.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Mr Bruff: AQA Language Paper 2",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/mrbruff"
         }
       ]
     },
@@ -1244,7 +1244,7 @@ gcseData.english.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Mr Salles: AQA Literature Paper 1",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/MrSallesTeachesEnglish"
         },
         {
           title: "Paper 2: Modern Text, Anthology & Unseen Poetry",
@@ -1255,7 +1255,7 @@ gcseData.english.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Mr Bruff: AQA Literature Paper 2",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/user/mrbruff"
         }
       ]
     }
@@ -1264,8 +1264,8 @@ gcseData.english.boards.aqa = {
 
 gcseData.english.boards.edexcel = {
   boardName: "Edexcel (Lang & Lit)",
-  pastPapersUrl: "https://pearson.com",
-  specUrl: "https://pearson.com",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/",
+  specUrl: "https://qualifications.pearson.com/content/dam/pdf/GCSE/English%20Language/2015/specification-and-sample-assesment/gcse-2015-englang-spec.pdf",
   papers: [
     {
       paperName: "English Language (1EN0)",
@@ -1333,8 +1333,8 @@ gcseData.compsci = {
 
 gcseData.compsci.boards.ocr = {
   boardName: "OCR (J277)",
-  pastPapersUrl: "https://ocr.org.uk",
-  specUrl: "https://ocr.org.uk",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-computer-science",
+  specUrl: "https://www.ocr.org.uk/images/558027-specification-gcse-computer-science-j277.pdf",
   papers: [
     {
       paperName: "Paper 1: Computer Systems",
@@ -1350,7 +1350,7 @@ gcseData.compsci.boards.ocr = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Craig'n'Dave: OCR Paper 1 Systems",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@craigndave"
         },
         {
           title: "1.3–1.4 Networks & Network Security",
@@ -1361,7 +1361,7 @@ gcseData.compsci.boards.ocr = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Craig'n'Dave: OCR Networks & Security",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@craigndave"
         },
         {
           title: "1.5–1.6 Systems Software & Ethical/Legal Impacts",
@@ -1371,7 +1371,7 @@ gcseData.compsci.boards.ocr = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Craig'n'Dave: OCR Software & Ethics",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@craigndave"
         }
       ]
     },
@@ -1387,7 +1387,7 @@ gcseData.compsci.boards.ocr = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Craig'n'Dave: OCR Algorithms",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@craigndave"
         },
         {
           title: "2.2–2.3 Programming & Robust Programs",
@@ -1397,7 +1397,7 @@ gcseData.compsci.boards.ocr = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Craig'n'Dave: OCR Programming",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@craigndave"
         },
         {
           title: "2.4–2.5 Boolean Logic & IDEs",
@@ -1407,7 +1407,7 @@ gcseData.compsci.boards.ocr = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Craig'n'Dave: OCR Logic & Translators",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@craigndave"
         }
       ]
     }
@@ -1416,8 +1416,8 @@ gcseData.compsci.boards.ocr = {
 
 gcseData.compsci.boards.aqa = {
   boardName: "AQA (8525)",
-  pastPapersUrl: "https://aqa.org.uk",
-  specUrl: "https://aqa.org.uk",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-computer-science",
+  specUrl: "https://www.aqa.org.uk/subjects/computer-science/gcse/computer-science-8525/specification",
   papers: [
     {
       paperName: "Paper 1: Computational Thinking & Programming",
@@ -1432,7 +1432,7 @@ gcseData.compsci.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Craig'n'Dave: AQA Paper 1 Algorithms",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@craigndave"
         }
       ]
     },
@@ -1449,7 +1449,7 @@ gcseData.compsci.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Craig'n'Dave: AQA Data & Systems",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@craigndave"
         },
         {
           title: "3.5–3.8 Networks, Cyber Security, SQL & Impacts",
@@ -1460,7 +1460,7 @@ gcseData.compsci.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Craig'n'Dave: AQA Networks & SQL",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@craigndave"
         }
       ]
     }
@@ -1488,9 +1488,9 @@ gcseData.geography.boards.aqa = {
             "Tropical storms: Form over oceans ≥ 27°C; Coriolis force creates spin. Know monitoring, prediction, protection, and planning.",
             "Climate change: Distinguish natural causes (orbital changes, volcanic activity, solar output) from human causes (fossil fuels, agriculture, deforestation) and mitigation vs adaptation."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/geography-revision/",
           videoLabel: "Watch AQA Paper 1: Natural Hazards",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/watch?v=OTPVffskjCY&list=PLc4H91L2ZAgeOrQlHqFrAa-izfrnSxGCx"
         },
         {
           title: "2. The Living World",
@@ -1498,9 +1498,9 @@ gcseData.geography.boards.aqa = {
             "Tropical rainforests: Nutrient cycling (leaching), biodiversity, adaptations (drip-tip leaves, buttress roots), and causes/impacts of deforestation (e.g. Malaysia/Amazon).",
             "Hot deserts OR Cold environments (know your school's chosen option): Opportunities for economic development vs challenges (extreme temperatures, inaccessibility) and sustainable management."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/geography-revision/",
           videoLabel: "Watch AQA Paper 1: Living World",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/watch?v=OTPVffskjCY&list=PLc4H91L2ZAgeOrQlHqFrAa-izfrnSxGCx"
         },
         {
           title: "3. Physical Landscapes in the UK",
@@ -1508,9 +1508,9 @@ gcseData.geography.boards.aqa = {
             "Coasts & Rivers (know your two chosen options): Memorise step-by-step formation sequences for landforms (e.g. headlands/bays, stacks, meanders, ox-bow lakes, waterfalls).",
             "Hard vs soft engineering: Always weigh financial cost, environmental impact, and long-term sustainability for 6- and 9-mark evaluation questions."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/geography-revision/",
           videoLabel: "Watch AQA Paper 1: Coasts & Rivers",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/watch?v=OTPVffskjCY&list=PLc4H91L2ZAgeOrQlHqFrAa-izfrnSxGCx"
         }
       ]
     },
@@ -1524,9 +1524,9 @@ gcseData.geography.boards.aqa = {
             "NEE/LIC city case study (e.g. Rio de Janeiro / Lagos) + UK city case study (e.g. London / Bristol / Manchester).",
             "Structure 9-mark urban answers using Social, Economic, and Environmental opportunities and challenges, backed up with specific facts/figures."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/geography-revision/",
           videoLabel: "Watch AQA Paper 2: Urban Issues",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/watch?v=OTPVffskjCY&list=PLc4H91L2ZAgeOrQlHqFrAa-izfrnSxGCx"
         },
         {
           title: "5. The Changing Economic World",
@@ -1534,9 +1534,9 @@ gcseData.geography.boards.aqa = {
             "Development indicators (GNI per capita, HDI, birth/death rates) and the Demographic Transition Model (DTM).",
             "NEE rapid economic development case study (e.g. Nigeria / India: role of TNCs, aid, environmental impacts) + UK post-industrial economy & North-South divide."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/geography-revision/",
           videoLabel: "Watch AQA Paper 2: Economic World",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/watch?v=OTPVffskjCY&list=PLc4H91L2ZAgeOrQlHqFrAa-izfrnSxGCx"
         },
         {
           title: "6. The Challenge of Resource Management",
@@ -1544,9 +1544,9 @@ gcseData.geography.boards.aqa = {
             "UK provision of food, water, and energy (food miles, water transfer schemes, changing UK energy mix).",
             "Global option (Food, Water, or Energy): Focus on strategies to increase supply and sustainable local schemes in an LIC/NEE."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/geography-revision/",
           videoLabel: "Watch AQA Paper 2: Resource Management",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/watch?v=OTPVffskjCY&list=PLc4H91L2ZAgeOrQlHqFrAa-izfrnSxGCx"
         }
       ]
     },
@@ -1560,9 +1560,9 @@ gcseData.geography.boards.aqa = {
             "Pre-release Issue Evaluation: Always make a clear decision ('Yes' or 'No'), support it with evidence from the resource booklet, and acknowledge/counter the alternative view.",
             "Fieldwork (Physical & Human): Know your hypotheses, sampling methods (random, systematic, stratified), risk assessments, data presentation limitations, and conclusions."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/geography-revision/",
           videoLabel: "Watch AQA Paper 3: Fieldwork & Issue Evaluation",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/watch?v=OTPVffskjCY&list=PLc4H91L2ZAgeOrQlHqFrAa-izfrnSxGCx"
         }
       ]
     }
@@ -1571,8 +1571,8 @@ gcseData.geography.boards.aqa = {
 
 gcseData.geography.boards.edexcel = {
   boardName: "Edexcel B (1GB0)",
-  pastPapersUrl: "https://pearson.com",
-  specUrl: "https://pearson.com",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-geography",
+  specUrl: "https://qualifications.pearson.com/content/dam/pdf/GCSE/Geography-A/2016/specification-and-sample-assessments/gcse-2016-l12-geography-a-spec.pdf",
   papers: [
     {
       paperName: "Paper 1: Global Geographical Issues",
@@ -1584,9 +1584,9 @@ gcseData.geography.boards.edexcel = {
             "Global atmospheric circulation (Hadley, Ferrel, Polar cells) and how it drives tropical cyclones and arid zones.",
             "Compare tectonic hazards (earthquakes/volcanoes) and tropical cyclones in a developed country vs a developing/emerging country."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/geography-revision/",
           videoLabel: "Watch Edexcel B Paper 1: Hazardous Earth",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@edexcelbgeographymadesimple"
         },
         {
           title: "2–3. Development Dynamics & Urbanising World",
@@ -1594,9 +1594,9 @@ gcseData.geography.boards.edexcel = {
             "Frank's Dependency Theory vs Rostow's Modernisation Theory, plus an emerging country case study (e.g. India).",
             "Megacity case study (e.g. Mumbai): Rapid rural-to-urban migration, informal housing (Dharavi), and bottom-up vs top-down development."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/geography-revision/",
           videoLabel: "Watch Edexcel B Paper 1: Development & Megacities",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@edexcelbgeographymadesimple"
         }
       ]
     },
@@ -1610,9 +1610,9 @@ gcseData.geography.boards.edexcel = {
             "UK's evolving physical landscape: Geology, coastal erosion/management, and river processes/flooding.",
             "UK's evolving human landscape: Dynamic UK city case study (e.g. London) + physical and human fieldwork investigations."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/geography-revision/",
           videoLabel: "Watch Edexcel B Paper 2: UK Landscapes",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@edexcelbgeographymadesimple"
         }
       ]
     },
@@ -1626,9 +1626,9 @@ gcseData.geography.boards.edexcel = {
             "People and the biosphere, tropical rainforest vs taiga biomes, and consuming energy resources (fossil fuels vs renewables).",
             "12-mark Decision-Making Exercise (DME): Synthesise data across the resource booklet, justify your chosen option, and evaluate why the rejected options are weaker."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://physicsandmathstutor.com/geography-revision/",
           videoLabel: "Watch Edexcel B Paper 3: DME Guide",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@edexcelbgeographymadesimple"
         }
       ]
     }
@@ -1642,8 +1642,8 @@ gcseData.history = {
 
 gcseData.history.boards.aqa = {
   boardName: "AQA (8145)",
-  pastPapersUrl: "https://aqa.org.uk",
-  specUrl: "https://aqa.org.uk",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-history",
+  specUrl: "https://www.aqa.org.uk/subjects/history/gcse/history-8145/specification/specification-at-a-glance",
   papers: [
     {
       paperName: "Paper 1: Understanding the Modern World",
@@ -1657,7 +1657,7 @@ gcseData.history.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch AQA History Paper 1 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@lovingthelearning"
         },
         {
           title: "Section B: Wider World Depth (e.g. Conflict & Tension / Cold War)",
@@ -1668,7 +1668,7 @@ gcseData.history.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch AQA History Conflict & Tension",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@lovingthelearning"
         }
       ]
     },
@@ -1685,7 +1685,7 @@ gcseData.history.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch AQA History Thematic Study",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@lovingthelearning"
         },
         {
           title: "Section B: British Depth & Historic Environment (e.g. Elizabethan England)",
@@ -1695,7 +1695,7 @@ gcseData.history.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch AQA History Elizabethan England",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@lovingthelearning"
         }
       ]
     }
@@ -1704,8 +1704,8 @@ gcseData.history.boards.aqa = {
 
 gcseData.history.boards.edexcel = {
   boardName: "Edexcel (1HI0)",
-  pastPapersUrl: "https://pearson.com",
-  specUrl: "https://pearson.com",
+  pastPapersUrl: "https://www.physicsandmathstutor.com/past-papers/gcse-history",
+  specUrl: "https://qualifications.pearson.com/content/dam/pdf/GCSE/History/2016/specification-and-sample-assessments/gcse-9-1-history-specification.pdf",
   papers: [
     {
       paperName: "Paper 1: Thematic Study & Historic Environment",
@@ -1720,7 +1720,7 @@ gcseData.history.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Edexcel History Paper 1 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@lovingthelearning"
         }
       ]
     },
@@ -1737,7 +1737,7 @@ gcseData.history.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Edexcel History Paper 2 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@lovingthelearning"
         }
       ]
     },
@@ -1753,7 +1753,7 @@ gcseData.history.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Edexcel History Paper 3 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@lovingthelearning"
         }
       ]
     }
@@ -1767,8 +1767,8 @@ gcseData.spanish = {
 
 gcseData.spanish.boards.aqa = {
   boardName: "AQA (8692)",
-  pastPapersUrl: "https://aqa.org.uk",
-  specUrl: "https://aqa.org.uk",
+  pastPapersUrl: "https://revisionworld.com/gcse-revision/spanish/spanish-gcse-past-papers/aqa-gcse-spanish-past-papers",
+  specUrl: "https://www.aqa.org.uk/subjects/spanish/gcse/spanish-8692/specification/specification-at-a-glance",
   papers: [
     {
       paperName: "Paper 1 & Paper 3: Listening & Reading",
@@ -1782,9 +1782,9 @@ gcseData.spanish.boards.aqa = {
             "Dictation (Listening): Listen for silent 'h', accents on past/future endings (habló vs hablo), and gender/plural agreements (-o/-a, -os/-as).",
             "Translation into English (Reading): Translate every single word accurately, paying close attention to verb tenses and negatives (nunca, tampoco, nadie)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.bbc.co.uk/bitesize/subjects/z4dqxnb?googsrc=ai-uk",
           videoLabel: "Watch AQA GCSE Spanish Listening & Reading Tips",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@MyGCSESpanishTutor-UK"
         }
       ]
     },
@@ -1799,9 +1799,9 @@ gcseData.spanish.boards.aqa = {
             "Read Aloud & Follow-up: Practise Spanish phonics (ll, ñ, j, z/ce/ci, silent h) and answer the follow-up questions with developed opinions.",
             "Photo Card & Conversation: Use PALM (People, Action, Location, Mood) to describe the photo, then include at least 3 tenses (past, present, future) and justified opinions in the conversation."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.bbc.co.uk/bitesize/subjects/z4dqxnb?googsrc=ai-uk",
           videoLabel: "Watch AQA GCSE Spanish Speaking Grade 9 Guide",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@MyGCSESpanishTutor-UK"
         }
       ]
     },
@@ -1817,9 +1817,9 @@ gcseData.spanish.boards.aqa = {
             "Variety of tenses: Include preterite, imperfect, present, near future (voy a + inf), simple future, and conditional across your essay.",
             "Translation into Spanish: Double-check verb endings, adjective agreements, and irregular preterite/future stems (fui, hice, tuve, podré, tendré)."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.bbc.co.uk/bitesize/subjects/z4dqxnb?googsrc=ai-uk",
           videoLabel: "Watch AQA GCSE Spanish Writing Grade 9 Phrases",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@MyGCSESpanishTutor-UK"
         }
       ]
     }
@@ -1828,8 +1828,8 @@ gcseData.spanish.boards.aqa = {
 
 gcseData.spanish.boards.edexcel = {
   boardName: "Edexcel (1SP1)",
-  pastPapersUrl: "https://pearson.com",
-  specUrl: "https://pearson.com",
+  pastPapersUrl: "https://revisionworld.com/gcse-revision/spanish/spanish-gcse-past-papers/aqa-gcse-spanish-past-papers",
+  specUrl: "https://qualifications.pearson.com/content/dam/pdf/GCSE/Spanish/2024/specification-and-sample-assessments/gq000027-gcse-spanish-specification-2024-issue-2.pdf",
   papers: [
     {
       paperName: "Paper 1: Speaking",
@@ -1842,9 +1842,9 @@ gcseData.spanish.boards.edexcel = {
             "Role-Play: Deliver clear, concise responses to each prompt without over-complicating—save your complex grammar for the Picture Task and Conversation.",
             "Conversation: Develop every answer with reasons ('ya que', 'dado que'), contrasting viewpoints ('sin embargo', 'por otro lado'), and 3+ time frames."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.bbc.co.uk/bitesize/subjects/z4dqxnb?googsrc=ai-uk",
           videoLabel: "Watch Edexcel GCSE Spanish Speaking Tips",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@MyGCSESpanishTutor-UK"
         }
       ]
     },
@@ -1859,9 +1859,9 @@ gcseData.spanish.boards.edexcel = {
             "Dictation (Listening): Use grammar clues even if a silent letter or soft ending is hard to hear (e.g. plural nouns need plural adjectives and verbs).",
             "Reading Comprehension: Read the questions first, underline tense markers in the text, and never leave multiple-choice or gap-fill boxes blank."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.bbc.co.uk/bitesize/subjects/z4dqxnb?googsrc=ai-uk",
           videoLabel: "Watch Edexcel GCSE Spanish Listening & Reading",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@MyGCSESpanishTutor-UK"
         }
       ]
     },
@@ -1876,9 +1876,9 @@ gcseData.spanish.boards.edexcel = {
             "Include idiomatic expressions ('vale la pena', 'me di cuenta de que', 'a pesar de que') alongside preterite, imperfect, future, and conditional verbs.",
             "Leave 5 minutes at the end solely to proofread verb endings, gender/number agreement, and accents."
           ],
-          pmtUrl: "https://physicsandmathstutor.com",
+          pmtUrl: "https://www.bbc.co.uk/bitesize/subjects/z4dqxnb?googsrc=ai-uk",
           videoLabel: "Watch Edexcel GCSE Spanish Writing Grade 9",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@MyGCSESpanishTutor-UK"
         }
       ]
     }
@@ -1892,8 +1892,8 @@ gcseData.business = {
 
 gcseData.business.boards.edexcel = {
   boardName: "Edexcel (1BS0)",
-  pastPapersUrl: "https://pearson.com",
-  specUrl: "https://pearson.com",
+  pastPapersUrl: "https://revisionworld.com/gcse-revision/business-studies/business-studies-gcse-past-papers/edexcel-gcse-business-studies-past-papers",
+  specUrl: "https://qualifications.pearson.com/content/dam/pdf/GCSE/Business/2017/specification-and-sample-assessments/gcse-business-spec-2017.pdf",
   papers: [
     {
       paperName: "Paper 1: Investigating Small Business (Theme 1)",
@@ -1908,7 +1908,7 @@ gcseData.business.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch BizConSesh: Edexcel Theme 1",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Bizconsesh"
         },
         {
           title: "1.4–1.5 Making the Business Effective & External Influences",
@@ -1919,7 +1919,7 @@ gcseData.business.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Tutor2u: Edexcel Theme 1 Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Bizconsesh"
         }
       ]
     },
@@ -1936,7 +1936,7 @@ gcseData.business.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch BizConSesh: Edexcel Theme 2 Growth & Marketing",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Bizconsesh"
         },
         {
           title: "2.3–2.5 Operational, Financial & HR Decisions",
@@ -1947,7 +1947,7 @@ gcseData.business.boards.edexcel = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch Tutor2u: Edexcel Theme 2 Finance & HR",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Bizconsesh"
         }
       ]
     }
@@ -1956,8 +1956,8 @@ gcseData.business.boards.edexcel = {
 
 gcseData.business.boards.aqa = {
   boardName: "AQA (8132)",
-  pastPapersUrl: "https://aqa.org.uk",
-  specUrl: "https://aqa.org.uk",
+  pastPapersUrl: "https://revisionworld.com/gcse-revision/business-studies/business-studies-gcse-past-papers/aqa-gcse-business-studies-past-papers",
+  specUrl: "https://www.aqa.org.uk/subjects/business/gcse/business-8132/specification",
   papers: [
     {
       paperName: "Paper 1: Influences of Operations & HRM on Business Activity",
@@ -1972,7 +1972,7 @@ gcseData.business.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch AQA Business Paper 1: Real World & Influences",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Bizconsesh/videos"
         },
         {
           title: "3.3–3.4 Business Operations & Human Resources",
@@ -1983,7 +1983,7 @@ gcseData.business.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch AQA Business: Operations & HR",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Bizconsesh/videos"
         }
       ]
     },
@@ -2000,7 +2000,7 @@ gcseData.business.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch AQA Business Paper 2: Marketing",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Bizconsesh/videos"
         },
         {
           title: "3.6 Finance (Cash Flow, Ratios & Evaluation)",
@@ -2011,7 +2011,7 @@ gcseData.business.boards.aqa = {
           ],
           pmtUrl: "https://physicsandmathstutor.com",
           videoLabel: "Watch AQA Business Paper 2: Finance",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@Bizconsesh/videos"
         }
       ]
     }
@@ -2025,8 +2025,8 @@ gcseData.mediafilm = {
 
 gcseData.mediafilm.boards.eduqasMedia = {
   boardName: "Eduqas Media Studies",
-  pastPapersUrl: "https://eduqas.co.uk",
-  specUrl: "https://eduqas.co.uk",
+  pastPapersUrl: "https://revisionworld.com/gcse-revision/media-studies-gcse-revision/media-studies-gcse-past-papers/eduqas-gcse-media-studies",
+  specUrl: "https://www.eduqas.co.uk/media/x3wbjgp1/eduqas-gcse-media-studies-spec-from-2017-e.pdf",
   papers: [
     {
       paperName: "Component 1: Exploring the Media",
@@ -2041,7 +2041,7 @@ gcseData.mediafilm.boards.eduqasMedia = {
           ],
           pmtUrl: "https://eduqas.co.uk",
           videoLabel: "Watch Mrs Fisher: Eduqas Media Component 1",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@mrsfisher8961"
         }
       ]
     },
@@ -2057,7 +2057,7 @@ gcseData.mediafilm.boards.eduqasMedia = {
           ],
           pmtUrl: "https://eduqas.co.uk",
           videoLabel: "Watch Mrs Fisher: Eduqas Media Component 2",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@mrsfisher8961"
         }
       ]
     }
@@ -2066,8 +2066,8 @@ gcseData.mediafilm.boards.eduqasMedia = {
 
 gcseData.mediafilm.boards.aqaMedia = {
   boardName: "AQA Media Studies (8572)",
-  pastPapersUrl: "https://aqa.org.uk",
-  specUrl: "https://aqa.org.uk",
+  pastPapersUrl: "http://revisionworld.com/gcse-revision/media-studies-gcse-revision/media-studies-gcse-past-papers/aqa-gcse-media-studies",
+  specUrl: "eduqas.co.uk/qualifications/film-studies-gcse/",
   papers: [
     {
       paperName: "Paper 1 & Paper 2: Media One & Media Two",
@@ -2081,7 +2081,7 @@ gcseData.mediafilm.boards.aqaMedia = {
           ],
           pmtUrl: "https://aqa.org.uk",
           videoLabel: "Watch AQA GCSE Media Studies CSP Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@mrsfisher8961"
         }
       ]
     }
@@ -2090,7 +2090,7 @@ gcseData.mediafilm.boards.aqaMedia = {
 
 gcseData.mediafilm.boards.eduqasFilm = {
   boardName: "Eduqas Film Studies",
-  pastPapersUrl: "https://eduqas.co.uk",
+  pastPapersUrl: "http://revisionworld.com/gcse-revision/media-studies-gcse-revision/media-studies-gcse-past-papers/aqa-gcse-media-studies",
   specUrl: "https://eduqas.co.uk",
   papers: [
     {
@@ -2106,7 +2106,7 @@ gcseData.mediafilm.boards.eduqasFilm = {
           ],
           pmtUrl: "https://eduqas.co.uk",
           videoLabel: "Watch Eduqas GCSE Film Studies Revision",
-          videoUrl: "https://youtube.com"
+          videoUrl: "https://youtube.com/@mrsfisher8961"
         }
       ]
     }
