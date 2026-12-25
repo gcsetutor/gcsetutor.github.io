@@ -917,3 +917,277 @@ gcseData.physics.boards.ocr = {
     }
   ]
 };
+
+gcseData.maths = {
+  name: "Maths",
+  boards: {}
+};
+
+gcseData.maths.boards.edexcel = {
+  boardName: "Edexcel (1MA1)",
+  pastPapersUrl: "https://pearson.com",
+  specUrl: "https://pearson.com",
+  papers: [
+    {
+      paperName: "Paper 1 (Non-Calculator)",
+      details: "1 hr 30 mins • 80 marks • Any topic may appear",
+      subtopics: [
+        {
+          title: "1. Number, Surds & Indices",
+          notes: [
+            "Fractional & negative indices: a⁻ⁿ = 1 ÷ aⁿ, and a^(m/n) = (ⁿ√a)ᵐ. Always find the root first before raising to the power.",
+            "Surds (Higher): Rationalise denominators by multiplying top and bottom by √a (or a − √b for two-term denominators).",
+            "Recurring decimals to fractions: Let x = decimal, multiply by 10/100/1000 to align recurring digits, subtract, and simplify.",
+            "Upper & lower bounds: Half the unit of accuracy above and below; for division (a ÷ b), Upper Bound = UB(a) ÷ LB(b)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Number & Surds",
+          videoUrl: "https://corbettmaths.com"
+        },
+        {
+          title: "2. Algebra, Quadratics & Graphs",
+          notes: [
+            "Solving quadratics: Factorise first; if not possible, use the Quadratic Formula or Completing the Square: a(x + p)² + q (turning point is (−p, q)).",
+            "Algebraic fractions: Factorise numerators and denominators completely before cancelling common brackets.",
+            "Iteration (Higher): Rearrange f(x) = 0 to make x the subject, substitute x₀ into ANS on your calculator, and press equals repeatedly.",
+            "Graph transformations: y = f(x) + a shifts vertically by +a; y = f(x + a) shifts horizontally by −a."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Algebra & Graphs",
+          videoUrl: "https://corbettmaths.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2 (Calculator)",
+      details: "1 hr 30 mins • 80 marks • Any topic may appear",
+      subtopics: [
+        {
+          title: "3. Ratio, Proportion & Rates of Change",
+          notes: [
+            "Reverse percentages: Divide the new amount by the decimal multiplier (e.g. after a 15% reduction, divide by 0.85).",
+            "Direct & inverse proportion (Higher): y ∝ x² means y = kx²; y ∝ 1/√x means y = k ÷ √x. Find k first using given values.",
+            "Velocity-time graphs: Gradient = acceleration; area under the graph (split into triangles and trapezia) = distance travelled."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Ratio & Proportion",
+          videoUrl: "https://corbettmaths.com"
+        },
+        {
+          title: "4. Geometry, Circle Theorems & Trig",
+          notes: [
+            "Non-right-angled triangles (Higher): Sine Rule (a/sinA = b/sinB), Cosine Rule (a² = b² + c² − 2bc·cosA), and Area = ½ab·sinC.",
+            "Exact trig values (Non-Calc): Memorise sin, cos, and tan for 0°, 30°, 45°, 60°, and 90°.",
+            "Circle theorems: Angle at centre = 2× angle at circumference; opposite angles in cyclic quadrilateral add to 180°; Alternate Segment Theorem.",
+            "Similar shapes: Linear scale factor = k, Area scale factor = k², Volume scale factor = k³."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Geometry & Trig",
+          videoUrl: "https://corbettmaths.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 3 (Calculator)",
+      details: "1 hr 30 mins • 80 marks • Any topic may appear",
+      subtopics: [
+        {
+          title: "5. Vectors & Transformations",
+          notes: [
+            "Vector proofs (Higher): Show two vectors are parallel by proving one is a scalar multiple of the other; show collinearity by proving parallel + sharing a common point.",
+            "Enlargements with negative scale factors invert the shape through the centre of enlargement."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Vectors",
+          videoUrl: "https://corbettmaths.com"
+        },
+        {
+          title: "6. Probability & Statistics",
+          notes: [
+            "Conditional probability (without replacement): Adjust both the numerator and denominator on the second branch of tree diagrams.",
+            "Histograms (Higher): Frequency Density = Frequency ÷ Class Width; Area of bar = Frequency.",
+            "Box plots & Cumulative Frequency: Plot cumulative frequency at the UPPER class boundary; Interquartile Range (IQR) = Q3 − Q1."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Probability & Stats",
+          videoUrl: "https://corbettmaths.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.maths.boards.aqa = {
+  boardName: "AQA (8300)",
+  pastPapersUrl: "https://aqa.org.uk",
+  specUrl: "https://aqa.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1 (Non-Calculator)",
+      details: "1 hr 30 mins • 80 marks • Any topic may appear",
+      subtopics: [
+        {
+          title: "1. Number, Surds & Bounds",
+          notes: [
+            "Index laws: Negative powers give reciprocals (a⁻ⁿ = 1 ÷ aⁿ); fractional powers give roots first then powers.",
+            "Surds (Higher): Simplify by pulling out the largest square factor; rationalise denominators using conjugate pairs.",
+            "Error intervals: Always write inequality signs as Lower Bound ≤ x < Upper Bound."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Number & Surds",
+          videoUrl: "https://corbettmaths.com"
+        },
+        {
+          title: "2. Algebra, Sequences & Functions",
+          notes: [
+            "Quadratic sequences (Higher): Halve the second difference to find the coefficient of n², subtract an² from the sequence, and find the linear nth term of what remains.",
+            "Composite & inverse functions (Higher): For fg(x), substitute g(x) into f(x); for f⁻¹(x), swap x and y and rearrange.",
+            "Algebraic proof: Represent even numbers as 2n, odd numbers as 2n + 1, and consecutive integers as n, n + 1, n + 2."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Algebra & Functions",
+          videoUrl: "https://corbettmaths.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2 (Calculator)",
+      details: "1 hr 30 mins • 80 marks • Any topic may appear",
+      subtopics: [
+        {
+          title: "3. Ratio, Proportion & Rates of Change",
+          notes: [
+            "Compound interest & depreciation: Initial Value × (Multiplier)ⁿ.",
+            "Gradient of a curve (Higher): Draw a tangent at the given point and calculate Change in y ÷ Change in x to estimate instantaneous rate of change."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Ratio & Rates",
+          videoUrl: "https://corbettmaths.com"
+        },
+        {
+          title: "4. Geometry, Circle Theorems & 3D Trig",
+          notes: [
+            "Circle theorems: Always state the exact theorem wording in 'give a reason' questions (e.g. 'Angle in a semicircle is 90°').",
+            "3D Trigonometry & Pythagoras (Higher): Break 3D shapes into two right-angled 2D triangles—find the base diagonal first."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Geometry & Trig",
+          videoUrl: "https://corbettmaths.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 3 (Calculator)",
+      details: "1 hr 30 mins • 80 marks • Any topic may appear",
+      subtopics: [
+        {
+          title: "5. Vectors & Transformations",
+          notes: [
+            "Combinations of transformations: Always describe single transformations fully (e.g. 'Rotation, 90° clockwise, centre (0, 0)').",
+            "Vector geometry (Higher): Express paths using given column vectors or letters, paying strict attention to arrow directions."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Vectors & Transformations",
+          videoUrl: "https://corbettmaths.com"
+        },
+        {
+          title: "6. Probability & Statistics",
+          notes: [
+            "Venn diagrams & set notation: A ∩ B means intersection (both A and B); A ∪ B means union (A or B or both); A' means not A.",
+            "Capture-recapture: Total population ≈ (First sample × Second sample) ÷ Marked in second sample."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Probability & Stats",
+          videoUrl: "https://corbettmaths.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.maths.boards.ocr = {
+  boardName: "OCR (J560)",
+  pastPapersUrl: "https://ocr.org.uk",
+  specUrl: "https://ocr.org.uk",
+  papers: [
+    {
+      paperName: "Paper 4 (Higher Calculator)",
+      details: "1 hr 30 mins • 100 marks • Any topic may appear",
+      subtopics: [
+        {
+          title: "1. Number, Bounds & Standard Form",
+          notes: [
+            "Product rule for counting: Multiply the number of choices at each stage to find total combinations.",
+            "Upper & lower bounds: For subtraction (a − b), Upper Bound = UB(a) − LB(b).",
+            "Standard form: Always write answers as A × 10ⁿ where 1 ≤ A < 10."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Number & Bounds",
+          videoUrl: "https://corbettmaths.com"
+        },
+        {
+          title: "2. Algebra, Inequalities & Circles",
+          notes: [
+            "Equation of a circle (Higher): x² + y² = r² (centre at origin, radius r). To find the tangent at a point, find the radius gradient first, then take its negative reciprocal.",
+            "Quadratic inequalities (Higher): Sketch the parabola, find the roots, and shade above (> 0) or below (< 0) the x-axis."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Algebra & Circles",
+          videoUrl: "https://corbettmaths.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 5 (Higher Non-Calculator)",
+      details: "1 hr 30 mins • 100 marks • Any topic may appear",
+      subtopics: [
+        {
+          title: "3. Ratio, Proportion & Rates",
+          notes: [
+            "Direct & inverse proportion: Set up an equation with constant k, substitute known values to solve for k, then answer the question.",
+            "Density, pressure, and speed: Always convert units first (e.g. minutes to hours by dividing by 60)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Ratio & Proportion",
+          videoUrl: "https://corbettmaths.com"
+        },
+        {
+          title: "4. Geometry, Circle Theorems & Trig",
+          notes: [
+            "Exact trig values: Know sin, cos, and tan for 0°, 30°, 45°, 60°, and 90° without a calculator.",
+            "Arc length = (θ ÷ 360) × πd; Sector area = (θ ÷ 360) × πr². Leave answers in terms of π on Non-Calculator."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Geometry & Trig",
+          videoUrl: "https://corbettmaths.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 6 (Higher Calculator)",
+      details: "1 hr 30 mins • 100 marks • Any topic may appear",
+      subtopics: [
+        {
+          title: "5. Vectors & Constructions",
+          notes: [
+            "Loci & constructions: Keep compass arcs visible—examiners award marks specifically for construction lines.",
+            "Vector geometry: Use ratio splits along lines carefully (e.g. a 2:3 split means 2/5 and 3/5 of the vector)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Vectors & Loci",
+          videoUrl: "https://corbettmaths.com"
+        },
+        {
+          title: "6. Probability & Statistics",
+          notes: [
+            "Histograms: Area of each bar represents frequency; use a known bar to calculate the vertical Frequency Density scale.",
+            "Tree diagrams & algebraic probability: Set up an equation from the given final probability and solve the resulting quadratic."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Corbettmaths: Probability & Stats",
+          videoUrl: "https://corbettmaths.com"
+        }
+      ]
+    }
+  ]
+};
