@@ -107,3 +107,193 @@ gcseData.biology.boards.aqa = {
     }
   ]
 };
+gcseData.biology.boards.edexcel = {
+  boardName: "Edexcel (1BI0)",
+  pastPapersUrl: "https://pearson.com",
+  specUrl: "https://pearson.com",
+  papers: [
+    {
+      paperName: "Paper 1 (Topics 1–5)",
+      details: "1 hr 45 mins • 100 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "1. Key Concepts in Biology",
+          notes: [
+            "Compare prokaryotic and eukaryotic cells, sub-cellular structures, and specialised cells.",
+            "Enzymes: Lock-and-key hypothesis, denaturation, and Core Practicals on pH and food tests.",
+            "Transport: Diffusion, osmosis (Core Practical with potato strips), and active transport."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Topic 1 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "2. Cells and Control",
+          notes: [
+            "Mitosis stages: Interphase, Prophase, Metaphase, Anaphase, Telophase, Cytokinesis.",
+            "Stem cells in animals and meristems in plants.",
+            "Nervous system: Sensory, relay, and motor neurones, synapses, and reflex arcs; Triple: brain and eye."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Topic 2 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "3. Genetics",
+          notes: [
+            "Meiosis, DNA structure (double helix, A-T and C-G base pairs), and protein synthesis.",
+            "Monohybrid inheritance, Punnett squares, sex determination, and codominance/blood groups (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Topic 3 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "4. Natural Selection and Genetic Modification",
+          notes: [
+            "Darwin and Wallace's theory of natural selection, pentadactyl limb, and Three Domains classification.",
+            "Selective breeding, genetic engineering (restriction enzymes & ligase), and tissue culture."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Topic 4 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "5. Health, Disease and Medicines",
+          notes: [
+            "Communicable vs non-communicable diseases, pathogens (cholera, TB, malaria, HIV), and STIs.",
+            "Immune response, immunisation, antibiotics, aseptic technique (Core Practical), and monoclonal antibodies."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Topic 5 Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2 (Topics 1, 6–9)",
+      details: "1 hr 45 mins • 100 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "6. Plant Structures and Functions",
+          notes: [
+            "Photosynthesis limiting factors, inverse square law, and Core Practical using algal balls.",
+            "Root hair cells, xylem (transpiration stream), phloem (translocation), and plant hormones (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Topic 6 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "7. Animal Coordination and Homeostasis",
+          notes: [
+            "Endocrine glands, adrenaline, thyroxine (negative feedback), menstrual cycle hormones, and contraception.",
+            "Blood glucose regulation (Type 1 vs Type 2 diabetes), thermoregulation, and kidneys (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Topic 7 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "8. Exchange and Transport in Animals",
+          notes: [
+            "Surface area to volume ratio, alveoli adaptations, blood components, blood vessels, and heart structure.",
+            "Aerobic vs anaerobic respiration and Core Practical on respiration rates."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Topic 8 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "9. Ecosystems and Material Cycles",
+          notes: [
+            "Abiotic/biotic factors, quadrats & belt transects (Core Practical), parasitism, and mutualism.",
+            "Carbon cycle, water cycle, nitrogen cycle, biodiversity, and food security."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Topic 9 Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+gcseData.biology.boards.ocr = {
+  boardName: "OCR Gateway (J247)",
+  pastPapersUrl: "https://ocr.org.uk",
+  specUrl: "https://ocr.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1 (Topics B1–B3)",
+      details: "1 hr 45 mins • 90 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "B1. Cell Level Systems",
+          notes: [
+            "Compare eukaryotic and prokaryotic cells, microscopy magnification, DNA & protein synthesis.",
+            "Enzymes (lock-and-key, temperature/pH effects) and aerobic vs anaerobic respiration."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway B1 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "B2. Scaling Up",
+          notes: [
+            "Diffusion, osmosis, active transport, mitosis, and stem cells.",
+            "Circulatory system (heart, blood vessels) and plant transport (xylem transpiration & phloem translocation)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway B2 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "B3. Organism Level Systems",
+          notes: [
+            "Nervous system (reflex arcs, eye & brain), endocrine system, and menstrual cycle hormones.",
+            "Homeostasis: Blood glucose regulation, thermoregulation, and kidney function/ADH (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway B3 Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2 (Topics B4–B6 & B7)",
+      details: "1 hr 45 mins • 90 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "B4. Community Level Systems",
+          notes: [
+            "Ecosystems, abiotic/biotic factors, carbon, water, and nitrogen cycles.",
+            "Decomposition rates and trophic levels/pyramids of biomass (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway B4 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "B5. Genes, Inheritance and Selection",
+          notes: [
+            "Meiosis, sexual vs asexual reproduction, genetic crosses (Punnett squares), and mutations.",
+            "Darwin/Wallace natural selection, speciation, and evidence for evolution."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway B5 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "B6. Global Challenges",
+          notes: [
+            "Quadrats & transects, biodiversity, food security, selective breeding, and genetic engineering.",
+            "Communicable vs non-communicable diseases, immunity, vaccines, and monoclonal antibodies."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway B6 Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
