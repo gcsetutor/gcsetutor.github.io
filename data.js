@@ -297,3 +297,323 @@ gcseData.biology.boards.ocr = {
     }
   ]
 };
+gcseData.chemistry = {
+  name: "Chemistry",
+  boards: {}
+};
+
+gcseData.chemistry.boards.aqa = {
+  boardName: "AQA (8462)",
+  pastPapersUrl: "https://aqa.org.uk",
+  specUrl: "https://aqa.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1 (Topics 1–5)",
+      details: "1 hr 45 mins • 100 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "1. Atomic Structure & Periodic Table",
+          notes: [
+            "Isotopes have the same number of protons but different numbers of neutrons.",
+            "Group 1 (Alkali metals) get more reactive down the group as the outer electron is further from the nucleus.",
+            "Group 7 (Halogens) get less reactive down the group because it is harder to gain an incoming electron.",
+            "Separation techniques: Filtration, crystallisation, simple/fractional distillation, and chromatography."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Atomic Structure",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "2. Bonding, Structure & Properties",
+          notes: [
+            "Ionic compounds have high melting points due to strong electrostatic forces between oppositely charged ions; they conduct electricity only when molten or dissolved.",
+            "Diamond has 4 covalent bonds per carbon (hard, doesn't conduct); Graphite has 3 covalent bonds with delocalised electrons between layers (soft, conducts electricity).",
+            "Metals conduct heat and electricity due to delocalised electrons moving through the giant metallic lattice."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Bonding",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "3. Quantitative Chemistry",
+          notes: [
+            "Moles = Mass ÷ Mr (Relative Formula Mass). Always check balancing numbers for reacting mass ratios.",
+            "Concentration (mol/dm³) = Moles ÷ Volume (dm³) (divide cm³ by 1,000 to get dm³).",
+            "Triple only: Percentage yield, Atom economy = (Mr of desired product ÷ Sum of Mr of all reactants) × 100, and gas volume (1 mole = 24 dm³ at RTP)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Quantitative Chemistry",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "4. Chemical Changes",
+          notes: [
+            "OIL RIG: Oxidation Is Loss of electrons, Reduction Is Gain of electrons.",
+            "Required Practical: Making soluble salts (reacting excess insoluble base with acid, filtering, and crystallising) and Titrations (Triple).",
+            "Electrolysis: Positive cations move to the negative cathode (reduction); negative anions move to the positive anode (oxidation)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Chemical Changes",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "5. Energy Changes",
+          notes: [
+            "Exothermic reactions release energy to surroundings (temperature rises); Endothermic reactions absorb energy (temperature falls).",
+            "Bond energy calculation: Energy change = Sum of bonds broken (reactants) − Sum of bonds formed (products).",
+            "Triple only: Chemical cells, batteries, and hydrogen fuel cells (2H₂ + O₂ → 2H₂O)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Energy Changes",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2 (Topics 6–10)",
+      details: "1 hr 45 mins • 100 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "6. Rate & Extent of Chemical Change",
+          notes: [
+            "Collision theory: Rate increases with higher temperature, concentration/pressure, surface area, or a catalyst (lowers activation energy).",
+            "Required Practical: Disappearing cross (sodium thiosulfate + HCl) and measuring gas syringe volume.",
+            "Le Chatelier's Principle (Higher): A reversible system shifts to oppose any change in temperature, pressure, or concentration."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Rates of Reaction",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "7. Organic Chemistry",
+          notes: [
+            "Alkanes are saturated hydrocarbons (CnH₂n₊₂); Alkenes are unsaturated with a C=C double bond (CnH₂n) and decolourise bromine water.",
+            "Fractional distillation separates crude oil by boiling point; Cracking breaks long alkanes into shorter alkanes + alkenes.",
+            "Triple only: Alcohols (-OH), Carboxylic acids (-COOH), esters, addition polymerisation, and condensation polymerisation (polyesters, DNA, proteins)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Organic Chemistry",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "8. Chemical Analysis",
+          notes: [
+            "Chromatography Rf value = Distance moved by substance ÷ Distance moved by solvent (always less than 1).",
+            "Gas tests: Hydrogen (squeaky pop), Oxygen (relights glowing splint), CO₂ (turns limewater cloudy), Chlorine (bleaches damp litmus paper).",
+            "Triple only: Flame tests (Li⁺ crimson, Na⁺ yellow, K⁺ lilac, Ca²⁺ orange-red, Cu²⁺ green), NaOH precipitate tests, and halide/sulfate/carbonate ion tests."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Chemical Analysis",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "9. Chemistry of the Atmosphere",
+          notes: [
+            "Early atmosphere was mostly CO₂ from volcanoes; algae/plants evolved photosynthesis, increasing O₂ and decreasing CO₂.",
+            "Greenhouse gases (CO₂, methane, water vapour) absorb long-wavelength infrared radiation reflected from Earth.",
+            "Pollutants: Carbon monoxide (toxic, incomplete combustion), sulfur dioxide & nitrogen oxides (acid rain), particulates (global dimming)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Atmosphere",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "10. Using Resources",
+          notes: [
+            "Potable water is safe to drink (not pure): fresh water is filtered and sterilised; sea water requires desalination (distillation or reverse osmosis).",
+            "Life Cycle Assessments (LCAs) evaluate environmental impact across raw materials, manufacture, use, and disposal.",
+            "Triple only: Corrosion/rusting prevention, alloys, ceramics/polymers/composites, and the Haber process (N₂ + 3H₂ ⇌ 2NH₃ at 450°C, 200 atm, iron catalyst)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Using Resources",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+gcseData.chemistry.boards.edexcel = {
+  boardName: "Edexcel (1CH0)",
+  pastPapersUrl: "https://pearson.com",
+  specUrl: "https://pearson.com",
+  papers: [
+    {
+      paperName: "Paper 1 (Topics 1–5)",
+      details: "1 hr 45 mins • 100 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "1. Key Concepts in Chemistry",
+          notes: [
+            "Atomic structure, isotopes, relative atomic mass (Ar) calculations, and periodic table arrangement.",
+            "Ionic, covalent, and metallic bonding, allotropes of carbon (diamond, graphite, graphene, fullerenes), and empirical formula/moles."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Chemistry Topic 1",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "2. States of Matter and Mixtures",
+          notes: [
+            "Particle model, state changes, purity (sharp melting points), and separation methods.",
+            "Core Practicals: Paper chromatography (Rf values) and investigating ink composition by simple distillation."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Chemistry Topic 2",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "3. Chemical Changes",
+          notes: [
+            "Acids, alkalis, pH scale, strong vs weak acids (ionisation), and Core Practical on preparing copper sulfate crystals.",
+            "Electrolysis of molten salts and aqueous solutions (Core Practical with copper sulfate) plus half-equations (Higher)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Chemistry Topic 3",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "4. Extracting Metals and Equilibria",
+          notes: [
+            "Reactivity series, oxidation/reduction (OIL RIG), extraction using carbon vs electrolysis, and phytomining/bioleaching.",
+            "Life Cycle Assessments (LCAs), recycling, and reversible reactions/dynamic equilibrium (Le Chatelier's Principle)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Chemistry Topic 4",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "5. Separate Chemistry 1 (Triple Only)",
+          notes: [
+            "Transition metals, rusting prevention, alloys, titrations (Core Practical) & concentration calculations.",
+            "Percentage yield, atom economy, molar gas volume (24 dm³ at RTP), Haber process, and hydrogen-oxygen fuel cells."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Chemistry Topic 5",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2 (Topics 1, 6–9)",
+      details: "1 hr 45 mins • 100 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "6. Groups in the Periodic Table",
+          notes: [
+            "Group 1 (alkali metals) reactions with water and increasing reactivity down the group.",
+            "Group 7 (halogens) displacement reactions and decreasing reactivity down the group; Group 0 (noble gases) inertness."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Chemistry Topic 6",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "7. Rates of Reaction and Energy Changes",
+          notes: [
+            "Collision theory, catalysts (activation energy), and Core Practical investigating rates (marble chips + HCl / sodium thiosulfate).",
+            "Exothermic vs endothermic reaction profiles and bond energy calculations (Higher)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Chemistry Topic 7",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "8. Fuels and Earth Science",
+          notes: [
+            "Crude oil fractional distillation, homologous series of alkanes, complete vs incomplete combustion, and catalytic cracking.",
+            "Evolution of Earth's atmosphere, greenhouse effect, climate change, and atmospheric pollutants."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Chemistry Topic 8",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "9. Separate Chemistry 2 (Triple Only)",
+          notes: [
+            "Qualitative analysis (Core Practical): Flame tests, cation NaOH tests, anion tests (carbonate, sulfate, halides).",
+            "Alkenes, alcohols, carboxylic acids, addition/condensation polymers, DNA/proteins, and nanoparticles."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Chemistry Topic 9",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+gcseData.chemistry.boards.ocr = {
+  boardName: "OCR Gateway (J248)",
+  pastPapersUrl: "https://ocr.org.uk",
+  specUrl: "https://ocr.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1 (Topics C1–C3)",
+      details: "1 hr 45 mins • 90 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "C1. Particles",
+          notes: [
+            "Particle model, physical vs chemical changes, atomic structure, isotopes, and history of the atom."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway C1 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "C2. Elements, Compounds and Mixtures",
+          notes: [
+            "Purity, separation techniques (filtration, crystallisation, distillation, chromatography), and periodic table trends.",
+            "Ionic, covalent, and metallic bonding, properties of giant lattices, and nanoparticles (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway C2 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "C3. Chemical Reactions",
+          notes: [
+            "Moles, empirical formula, conservation of mass, exothermic/endothermic energy profiles, and bond energies.",
+            "Acids, alkalis, neutralisation, redox reactions (OIL RIG), and electrolysis."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway C3 Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2 (Topics C4–C6 & C7)",
+      details: "1 hr 45 mins • 90 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "C4. Predicting and Identifying Reactions",
+          notes: [
+            "Group 1, Group 7, Group 0, and transition metals (Triple).",
+            "Qualitative ion tests: Flame tests, NaOH precipitates, halide/sulfate/carbonate tests, and instrumental analysis."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway C4 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "C5. Monitoring and Controlling Reactions",
+          notes: [
+            "Titrations, atom economy, percentage yield, molar gas volume, rates of reaction, and Le Chatelier's Principle."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway C5 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "C6. Global Challenges",
+          notes: [
+            "Extracting metals, LCAs, Haber process, crude oil, alkanes/alkenes, alcohols, carboxylic acids, polymers, and Earth's atmosphere."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway C6 Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
