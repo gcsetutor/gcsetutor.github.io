@@ -617,3 +617,300 @@ gcseData.chemistry.boards.ocr = {
     }
   ]
 };
+gcseData.physics = {
+  name: "Physics",
+  boards: {}
+};
+
+gcseData.physics.boards.aqa = {
+  boardName: "AQA (8463)",
+  pastPapersUrl: "https://aqa.org.uk",
+  specUrl: "https://aqa.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1 (Topics 1–4)",
+      details: "1 hr 45 mins • 100 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "1. Energy",
+          notes: [
+            "Key equations: Ek = ½mv², Ep = mgh, Ee = ½ke², P = E ÷ t, Efficiency = Useful output ÷ Total input.",
+            "Required Practical: Specific Heat Capacity (ΔE = m c Δθ) and Thermal Insulation (Triple).",
+            "Renewable vs non-renewable energy resources: know reliability, environmental impact, and start-up times."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Energy",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "2. Electricity",
+          notes: [
+            "Series circuits: current is the same everywhere; potential difference is shared. Parallel circuits: potential difference is the same across branches; current splits.",
+            "Required Practicals: Resistance of a wire (length vs resistance) and I-V characteristics (ohmic resistor, filament lamp, diode).",
+            "Key equations: Q = It, V = IR, P = VI = I²R, E = QV. Triple: Static electricity and electric fields."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Electricity",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "3. Particle Model of Matter",
+          notes: [
+            "Density (ρ = m ÷ V) — Required Practical: measuring density of regular/irregular solids (using a Eureka can) and liquids.",
+            "Internal energy = total kinetic + potential energy of all particles. During a state change, temperature stays constant because potential energy changes.",
+            "Specific Latent Heat (E = mL) and gas pressure (Boyle's Law for Triple: pV = constant)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Particle Model",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "4. Atomic Structure",
+          notes: [
+            "Alpha scattering experiment proved atoms have a small, dense, positively charged nucleus surrounded by mostly empty space.",
+            "Radiation types: Alpha (helium nucleus, stopped by paper, highly ionising), Beta (fast electron, stopped by aluminium), Gamma (EM wave, reduced by thick lead).",
+            "Half-life is the time taken for the number of undecayed nuclei (or count rate) to halve. Triple: Nuclear fission and fusion."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Atomic Structure",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2 (Topics 5–8)",
+      details: "1 hr 45 mins • 100 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "5. Forces",
+          notes: [
+            "Newton's Laws: 1st (balanced forces = constant velocity), 2nd (F = ma), 3rd (equal and opposite interaction pairs).",
+            "Required Practicals: Force and extension (Hooke's Law, F = ke) and Acceleration (F = ma with light gates/trolley).",
+            "Stopping distance = Thinking distance + Braking distance. Higher: Momentum (p = mv). Triple: Moments, levers, gears, and fluid pressure."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Forces",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "6. Waves",
+          notes: [
+            "Transverse waves oscillate perpendicular to energy transfer (all EM waves, water waves); Longitudinal oscillate parallel (sound waves).",
+            "Wave speed: v = f λ. Required Practicals: Ripple tank, waves on a string, and Leslie cube (infrared radiation).",
+            "EM Spectrum (low to high frequency): Radio, Micro, Infrared, Visible, UV, X-ray, Gamma. Triple: Lenses, reflection/refraction, sound/ultrasound, black body radiation."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Waves",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "7. Magnetism and Electromagnetism",
+          notes: [
+            "Fleming's Left-Hand Rule (Motor Effect): Thumb = Motion/Force, First finger = Field (N to S), Second finger = Current (+ to −). F = B I l.",
+            "Triple only: Generator effect (induced potential), alternators (AC) vs dynamos (DC), microphones, loudspeakers, and transformers (Vp/Vs = Np/Ns)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Magnetism",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "8. Space Physics (Triple Only)",
+          notes: [
+            "Star life cycle: Nebula → Protostar → Main sequence star → Red giant (sun-sized) or Red supergiant (massive) → White/Black dwarf OR Supernova → Neutron star/Black hole.",
+            "Circular orbits: Gravity provides centripetal force; constant speed, changing velocity (direction changes).",
+            "Red-shift proves distant galaxies are moving away faster, providing evidence for the Big Bang theory and dark energy."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch FreeScienceLessons: Space Physics",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.physics.boards.edexcel = {
+  boardName: "Edexcel (1PH0)",
+  pastPapersUrl: "https://pearson.com",
+  specUrl: "https://pearson.com",
+  papers: [
+    {
+      paperName: "Paper 1 (Topics 1–7)",
+      details: "1 hr 45 mins • 100 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "1–2. Motion and Forces",
+          notes: [
+            "Distance-time and velocity-time graphs (gradient = acceleration; area under v-t graph = distance).",
+            "Newton's 1st, 2nd (F = ma), and 3rd laws, Core Practical on force, mass, and acceleration, and momentum (p = mv)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Physics Motion & Forces",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "3. Conservation of Energy",
+          notes: [
+            "GPE (ΔGPE = mgh), Kinetic Energy (KE = ½mv²), Sankey diagrams, efficiency, and renewable/non-renewable energy resources."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Physics Energy",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "4–5. Waves, Light & EM Spectrum",
+          notes: [
+            "Wave speed (v = fλ), Core Practical on wave speed in solids and liquids, refraction, lenses (Triple), and EM spectrum uses/dangers."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Physics Waves & Light",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "6–7. Radioactivity & Astronomy",
+          notes: [
+            "Alpha, beta, gamma decay equations, half-life, background radiation, nuclear fission and fusion (Triple).",
+            "Astronomy (Triple only): Solar system, star life cycle, red-shift, Big Bang vs Steady State theory."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Physics Radioactivity & Space",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2 (Topics 1, 8–15)",
+      details: "1 hr 45 mins • 100 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "8–9. Energy, Forces Doing Work & Rotational Forces",
+          notes: [
+            "Work done (E = Fd), power (P = E ÷ t), vector diagrams, and Triple: Moments (M = Fd), levers, and gears."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Physics Work & Moments",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "10–11. Electricity, Circuits & Static Electricity",
+          notes: [
+            "Series & parallel circuits, Core Practical on I-V characteristics, electrical power (P = IV), mains safety, and static electricity (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Physics Electricity",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "12–13. Magnetism & Electromagnetic Induction",
+          notes: [
+            "Magnetic fields, Fleming's Left-Hand Rule (F = BIl), motors, electromagnetic induction, generators, and transformers (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Physics Magnetism",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "14–15. Particle Model & Forces and Matter",
+          notes: [
+            "Density (Core Practical), specific heat capacity, specific latent heat, gas pressure/Kelvin scale, Hooke's Law (Core Practical), and fluid pressure (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Physics Particle Model",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.physics.boards.ocr = {
+  boardName: "OCR Gateway (J249)",
+  pastPapersUrl: "https://ocr.org.uk",
+  specUrl: "https://ocr.org.uk",
+  papers: [
+    {
+      paperName: "Paper 1 (Topics P1–P4)",
+      details: "1 hr 45 mins • 90 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "P1. Matter",
+          notes: [
+            "Atomic structure history, density (ρ = m ÷ V), specific heat capacity, specific latent heat, and gas pressure/temperature relationships."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway P1 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "P2. Forces",
+          notes: [
+            "Motion graphs, Newton's Laws (F = ma), momentum (p = mv), Hooke's Law (F = kx), moments, gears, and fluid pressure (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway P2 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "P3. Electricity",
+          notes: [
+            "Static electricity & electric fields (Triple), series & parallel circuits, V = IR, I-V characteristics, and power (P = IV)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway P3 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "P4. Magnetism and Magnetic Fields",
+          notes: [
+            "Permanent & induced magnets, solenoids, Fleming's Left-Hand Rule (F = BIl), motors, generators, microphones, and transformers (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway P4 Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "Paper 2 (Topics P5–P8 & P9)",
+      details: "1 hr 45 mins • 90 marks • 50% of GCSE",
+      subtopics: [
+        {
+          title: "P5. Waves in Matter",
+          notes: [
+            "Wave speed (v = fλ), reflection, refraction, sound/ultrasound, seismic waves, lenses, and colour/black body radiation (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway P5 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "P6. Radioactivity",
+          notes: [
+            "Alpha, beta, gamma decay equations, half-life, contamination vs irradiation, nuclear fission, and nuclear fusion (Triple)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway P6 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "P7. Energy",
+          notes: [
+            "Work done, Ek = ½mv², Ep = mgh, power, efficiency, thermal insulation, and national/global energy resources."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway P7 Revision",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "P8. Global Challenges",
+          notes: [
+            "Stopping distances, car safety features, National Grid, and Space Physics (Triple: star life cycle, red-shift, Big Bang theory)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch OCR Gateway P8 Revision",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
