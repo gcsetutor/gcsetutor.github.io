@@ -297,6 +297,7 @@ gcseData.biology.boards.ocr = {
     }
   ]
 };
+
 gcseData.chemistry = {
   name: "Chemistry",
   boards: {}
@@ -432,6 +433,7 @@ gcseData.chemistry.boards.aqa = {
     }
   ]
 };
+
 gcseData.chemistry.boards.edexcel = {
   boardName: "Edexcel (1CH0)",
   pastPapersUrl: "https://pearson.com",
@@ -541,6 +543,7 @@ gcseData.chemistry.boards.edexcel = {
     }
   ]
 };
+
 gcseData.chemistry.boards.ocr = {
   boardName: "OCR Gateway (J248)",
   pastPapersUrl: "https://ocr.org.uk",
