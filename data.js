@@ -1191,3 +1191,137 @@ gcseData.maths.boards.ocr = {
     }
   ]
 };
+
+gcseData.english = {
+  name: "English",
+  boards: {}
+};
+
+gcseData.english.boards.aqa = {
+  boardName: "AQA (Lang & Lit)",
+  pastPapersUrl: "https://aqa.org.uk",
+  specUrl: "https://aqa.org.uk",
+  papers: [
+    {
+      paperName: "English Language (8700)",
+      details: "Paper 1 (Fiction) & Paper 2 (Non-Fiction) • 50% each",
+      subtopics: [
+        {
+          title: "Paper 1: Explorations in Creative Reading & Writing",
+          notes: [
+            "Q2 (Language, 8 marks): Zoom in on 2–3 specific words/techniques and explain the exact effect on the reader—avoid vague phrases like 'makes the reader want to read on'.",
+            "Q3 (Structure, 8 marks): Track how focus shifts from beginning → middle → end (zooming in/out, cyclical structure, foreshadowing, pace).",
+            "Q4 (Evaluation, 20 marks): Agree strongly with the statement and analyse both 'what' the writer shows and 'how' (methods) they achieve it.",
+            "Q5 (Creative Writing, 40 marks): Plan a 5-part narrative arc, start in media res, use a cyclical ending, and vary sentence lengths for tension."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Mr Salles: AQA Language Paper 1",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "Paper 2: Writers' Viewpoints and Perspectives",
+          notes: [
+            "Q2 (Summary, 8 marks): Use SQI (Statement, Quote, Inference) to synthesise differences/similarities between Source A and Source B without analysing language.",
+            "Q4 (Comparison, 16 marks): Compare the writers' attitudes/perspectives AND the methods (tone, irony, emotive language, statistics) used to convey them.",
+            "Q5 (Transactional Writing, 40 marks): Match form (article, speech, letter), use ethos/pathos/logos, counter-arguments, and sophisticated punctuation (; : —)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Mr Bruff: AQA Language Paper 2",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "English Literature (8702)",
+      details: "Paper 1 (Shakespeare & 19th-C) • Paper 2 (Modern, Poetry & Unseen)",
+      subtopics: [
+        {
+          title: "Paper 1: Shakespeare & 19th-Century Novel",
+          notes: [
+            "Thesis-led essays: Open with a conceptualised thesis statement answering 'why' the writer presents a character/theme in relation to Jacobean or Victorian society.",
+            "Embed short, juicy quotations (1–4 words) and analyse multiple interpretations ('Alternatively...', 'On a deeper level...').",
+            "Weave AO3 context naturally into your analysis as the writer's purpose rather than bolting on isolated history facts."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Mr Salles: AQA Literature Paper 1",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "Paper 2: Modern Text, Anthology & Unseen Poetry",
+          notes: [
+            "Modern Text (e.g. An Inspector Calls): Focus on dramatic devices (stage directions, lighting, dramatic irony) and the writer's message to the audience.",
+            "Poetry Comparison: Compare ideas, attitudes, and poetic methods (form, caesura, enjambment, imagery) from the very first sentence.",
+            "Unseen Poetry (24 + 8 marks): Identify the 'volta' (turning point) in the poem and explain how the message shifts by the final stanza."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Mr Bruff: AQA Literature Paper 2",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
+
+gcseData.english.boards.edexcel = {
+  boardName: "Edexcel (Lang & Lit)",
+  pastPapersUrl: "https://pearson.com",
+  specUrl: "https://pearson.com",
+  papers: [
+    {
+      paperName: "English Language (1EN0)",
+      details: "Paper 1 (Fiction & Imaginative) • Paper 2 (Non-Fiction & Transactional)",
+      subtopics: [
+        {
+          title: "Paper 1: Fiction and Imaginative Writing",
+          notes: [
+            "Q3 (Language & Structure, 6 marks): Cover BOTH language choices and structural features (sentence types, punctuation, narrative perspective) for full marks.",
+            "Q4 (Evaluation, 15 marks): Evaluate how successfully the writer achieves an effect using 'SITE' (Settings, Ideas, Themes, Events).",
+            "Q5/Q6 (Imaginative Writing, 40 marks): Focus on character voice, sensory imagery, and structural control rather than an overly complicated plot."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Language Paper 1 Guide",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "Paper 2: Non-Fiction and Transactional Writing",
+          notes: [
+            "Q3 (Language & Structure, 15 marks): Analyse how the writer uses rhetorical devices, tone shifts, and paragraphing to persuade or inform.",
+            "Q6 (Evaluation, 15 marks) & Q7a/b (Comparison, 6 + 14 marks): Compare similarities first (7a), then compare writers' ideas, perspectives, and methods (7b).",
+            "Q8/Q9 (Transactional Writing, 40 marks): Adapt tone and register strictly to the audience and format (speech, article, review, letter)."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Language Paper 2 Guide",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    },
+    {
+      paperName: "English Literature (1ET0)",
+      details: "Paper 1 (Shakespeare & Post-1914) • Paper 2 (19th-C Novel & Poetry)",
+      subtopics: [
+        {
+          title: "Paper 1: Shakespeare and Post-1914 Literature",
+          notes: [
+            "Shakespeare Part (a) (20 marks): Close language, form, and structure analysis of the printed extract only—do not bring in outside quotes here.",
+            "Shakespeare Part (b) (20 marks): Link the theme/character to the wider play AND weave in Elizabethan/Jacobean context (AO3).",
+            "Post-1914 Text (40 marks, includes 8 SPaG): Memorise 15–20 versatile quotes covering key themes, staging, and social context."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Literature Paper 1 Guide",
+          videoUrl: "https://youtube.com"
+        },
+        {
+          title: "Paper 2: 19th-Century Novel and Poetry since 1789",
+          notes: [
+            "19th-Century Novel: Part (a) analyses the extract (AO2); Part (b) explores the theme across the whole novel (AO1—no AO3 required on Edexcel 19th-C!).",
+            "Anthology Poetry Comparison (20 marks): Compare both named and chosen poems continuously using form, structure, imagery, and context.",
+            "Unseen Poetry Comparison (20 marks): Focus closely on poetic voice, imagery, enjambment, and contrasting viewpoints."
+          ],
+          pmtUrl: "https://physicsandmathstutor.com",
+          videoLabel: "Watch Edexcel Literature Paper 2 Guide",
+          videoUrl: "https://youtube.com"
+        }
+      ]
+    }
+  ]
+};
