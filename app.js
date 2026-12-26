@@ -89,8 +89,8 @@ function goHome() {
 
   appContent.innerHTML = `
     <div class="banner-card">
-      <h2 style="margin:0 0 0.4rem 0;">GCSE Top-Band Revision Hub</h2>
-      <p style="color: var(--muted); margin:0;">Specification-aligned notes, PMT topic questions, past papers, and high-yield videos for Grades 7–9.</p>
+      <h2 style="margin:0 0 0.4rem 0;">GCSE Revision Hub</h2>
+      <p style="color: var(--muted); margin:0;">For GCSE students, made by a GCSE student.</p>
     </div>
     <div class="grid">${cardsHtml}</div>
   `;
