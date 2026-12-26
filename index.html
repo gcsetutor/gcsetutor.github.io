@@ -3,32 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GCSE Peanut</title>
+  <title>GCSE Revision</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="container">
-      <h1 onclick="goHome()">GCSE Peanut</h1>
+  <!-- Top App Bar (Cognito / Seneca Style) -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-toggle" onclick="toggleSidebar()" aria-label="Toggle Menu">☰</button>
+      <span class="brand" onclick="goHome()">GCSE Revision</span>
+    </div>
+
+    <div class="topbar-center">
+      <input type="text" id="search-input" placeholder="Search subjects, papers, or subtopics..." oninput="handleSearch(this.value)">
+    </div>
+
+    <div class="topbar-right">
+      <button class="nav-pill-btn" onclick="showHowToRevise()">How to revise</button>
+      <button class="theme-btn" id="theme-toggle" onclick="toggleTheme()">☀️ Light</button>
     </div>
   </header>
 
-  <div class="utility-bar">
-    <div class="container utility-flex">
-      <div class="search-wrap">
-        <label for="search-input">SEARCH</label>
-        <input type="text" id="search-input" placeholder="Search topics, papers, subjects..." oninput="handleSearch(this.value)">
-      </div>
-      <button class="revise-link-btn" onclick="showHowToRevise()">How to revise</button>
-    </div>
+  <!-- App Shell: Left Course Sidebar + Main Workspace -->
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">SUBJECTS & BOARDS</div>
+      <div id="sidebar-tree"></div>
+    </aside>
+
+    <main class="workspace" id="app-content"></main>
   </div>
-
-  <main class="container" id="app-content"></main>
-
-  <footer>
-    Built for GCSE students, by a GCSE student.
-  </footer>
 
   <script src="data.js"></script>
   <script src="app.js"></script>
